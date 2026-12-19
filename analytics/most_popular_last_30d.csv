@@ -1,494 +1,495 @@
 rank,listing_type,id,name,author,author_alias,attribution_link,download_change,adjusted_download_change,current_total,adjusted_current_total,baseline_total,adjusted_baseline_total,latest_snapshot,baseline_snapshot
-1,mod,japanese-trains,Japanese Trains,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,1254,1254,3667,3667,2413,2413,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-2,mod,demand-developer,Demand Developer,Zaschrona,Zaschrona,https://github.com/Zaschrona,478,478,1278,1278,800,800,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-3,map,genoa,Genoa,Maximilian284,max02,https://github.com/Maximilian284,378,378,1240,1240,862,862,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-4,map,seoul-4,Seoul,budhakr,budhakr,https://github.com/budhakr,361,361,4158,4158,3797,3797,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-5,mod,transit-overlay,Transit Overlay,BarKuperman,BarKuperman,https://github.com/BarKuperman,359,359,7011,7011,6652,6652,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-6,mod,map-markers,Map Markers,roquerodrigo,roquerodrigo,https://github.com/roquerodrigo,358,358,1789,1789,1431,1431,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-7,map,nz-wellington,Wellington,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,318,318,1102,1102,784,784,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-8,mod,auto-lines,Auto Lines,roquerodrigo,roquerodrigo,https://github.com/roquerodrigo,311,311,2138,2138,1827,1827,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-9,map,sydney,Sydney,WillBarouch,WillBarouch,https://github.com/WillBarouch,290,290,1999,1999,1709,1709,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-10,mod,neighborhood-station-names,Neighborhood Station Names,pendulating,pendulating,https://github.com/pendulating,282,282,3037,3037,2755,2755,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-11,mod,improved-schematics,Improved Schematics,martig7,martig7,https://github.com/martig7,268,268,7217,7217,6949,6949,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-12,mod,distance-circles,Station Catchment Viewer,crumpetime,muffintime,https://github.com/crumpetime,267,267,9322,9322,9055,9055,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-13,map,mfn-lasvegas,Las Vegas,crumpetime,muffintime,https://github.com/crumpetime,260,260,1032,1032,772,772,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-14,map,bangkok-area,Bangkok,guitarpawat,guitarpawat,https://github.com/guitarpawat,231,231,235,235,4,4,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-15,mod,induced-demand,Induced Demand,martig7,martig7,https://github.com/martig7,230,230,5104,5104,4874,4874,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-16,map,singapore,Singapore,Zeepheru,Zeepheru,https://github.com/Zeepheru,222,222,222,222,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-17,mod,idfmpack,Paris IdFM Trains Pack,Haeffound,Haeffound,https://github.com/Haeffound,196,196,340,340,144,144,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-18,map,paris-ile-de-france,Paris - Ile de France,pierreggt,pierreggt,https://github.com/pierreggt,170,170,1892,1892,1722,1722,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-19,mod,subwaybuilder-regions,Regions,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,164,164,6096,6096,5932,5932,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-20,map,toronto,Toronto,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,156,156,3985,3985,3829,3829,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-21,mod,station-dots,Station Dots,nzh0172,naz,https://github.com/nzh0172,144,144,3836,3836,3692,3692,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-22,mod,valdotoriums-trains,Valdotoriums S-Bahn and Trams,Valdotorium,Valdotorium,https://github.com/Valdotorium,138,138,4460,4460,4322,4322,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-23,mod,track-anarchy,Track Anarchy,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,134,134,2385,2385,2251,2251,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-24,mod,orbital-surveyor,Orbital Surveyor,BarKuperman,BarKuperman,https://github.com/BarKuperman,131,131,2808,2808,2677,2677,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-25,mod,mtr-trains,Hong Kong MTR Trains,MaxCheng95,MaxCheng95,https://github.com/MaxCheng95,130,130,260,260,130,130,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-26,map,montreal,Montreal,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,128,128,2817,2817,2689,2689,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-27,map,lyon,Lyon - Vallée du Rhône & Alpes,pierreggt,pierreggt,https://github.com/pierreggt,128,128,551,551,423,423,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-28,map,mfn-hong-kong,Hong Kong,crumpetime,muffintime,https://github.com/crumpetime,127,127,3513,3513,3386,3386,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-29,map,amba,Buenos Aires,hernang87,hernang87,https://github.com/hernang87,120,120,813,813,693,693,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-30,map,berlin-val,Berlin,Valdotorium,Valdotorium,https://github.com/Valdotorium,119,119,3026,3026,2907,2907,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-31,mod,uk-generic-trains,UK Generic Trains Pack,Zeepheru,Zeepheru,https://github.com/Zeepheru,114,114,228,228,114,114,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-32,map,strasbourg,Strasbourg,pierreggt,pierreggt,https://github.com/pierreggt,113,113,416,416,303,303,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-33,mod,intercity-hsr-trains,"Intercity, HSR & Express Metro Trains",danielloong714,danielloong714,https://github.com/danielloong714,111,111,878,878,767,767,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-34,mod,any-money,anyMoney,nzh0172,naz,https://github.com/nzh0172,109,109,2907,2907,2798,2798,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-35,map,marseille,Marseille - Provence,pierreggt,pierreggt,https://github.com/pierreggt,107,107,456,456,349,349,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-36,map,toulouse,Toulouse - Occitanie,pierreggt,pierreggt,https://github.com/pierreggt,106,106,361,361,255,255,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-37,mod,noah-study-mod,Studies and Reviews,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,105,105,269,269,164,164,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-38,map,lima-callao,Lima,drakersan1,drakersan1,https://github.com/drakersan1,104,104,135,135,31,31,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-39,mod,network-status,Network Status,Valdotorium,Valdotorium,https://github.com/Valdotorium,102,102,3393,3393,3291,3291,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-40,mod,mode-manager,Mode Manager,Mpfk,Mpfk,https://github.com/Mpfk,101,101,2280,2280,2179,2179,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-41,mod,strict-snap,Strict Snap,YellowAquarium,YellowAquarium,https://github.com/YellowAquarium,101,101,101,101,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-42,mod,simple-trains,Simple Trains,Bobby-047,Bobby-047,https://github.com/Bobby-047,99,99,4179,4179,4080,4080,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-43,mod,taiwan-trains,Taiwanese Metro and TR Pack,MaxCheng95,MaxCheng95,https://github.com/MaxCheng95,96,96,213,213,117,117,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-44,mod,subway-builder-performance,Subway Builder Performance,rexmhall09,rexmhall09,https://github.com/rexmhall09,93,93,1730,1730,1637,1637,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-45,map,moscow-and-oblast,Moscow,akospanov,akospanov,https://github.com/akospanov,91,91,633,633,542,542,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-46,map,lille,Lille - Flandre & Hainaut,pierreggt,pierreggt,https://github.com/pierreggt,91,91,406,406,315,315,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-47,map,vancouver,Vancouver,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,90,90,2329,2329,2239,2239,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-48,mod,upzoned-transit,Upzoned Transit,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,90,90,986,986,896,896,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-49,map,au-melbourne,Melbourne,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,90,90,816,816,726,726,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-50,map,eurodistrict-bale,Eurodistrict of Basel,pierreggt,pierreggt,https://github.com/pierreggt,86,86,224,224,138,138,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-51,mod,game-speedup,Game SpeedUp,Valdotorium,Valdotorium,https://github.com/Valdotorium,85,85,3017,3017,2932,2932,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-52,map,singapore-val,Singapore,Valdotorium,Valdotorium,https://github.com/Valdotorium,84,84,2171,2171,2087,2087,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-53,map,yukina-tw-taipei,臺北 (Taipei),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,82,82,2496,2496,2414,2414,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-54,map,corse,Corse,pierreggt,pierreggt,https://github.com/pierreggt,81,81,184,184,103,103,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-55,mod,citymapper,Citymapper,Gio1112,giorgiodabest,https://giorgio.is-a.dev/,80,80,3108,3108,3028,3028,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-56,mod,missed-connections,Missed Connections,rslurry,slurry,https://github.com/rslurry,80,80,2282,2282,2202,2202,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-57,map,arc-mediterraneen,L'Arc Méditerranéen,pierreggt,pierreggt,https://github.com/pierreggt,80,80,173,173,93,93,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-58,mod,track-visualizer,track height visualizer,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,78,78,2956,2956,2878,2878,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-59,map,yukina-pl-warszawa,Warszawa,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,78,78,2010,2010,1932,1932,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-60,map,rennes,Rennes,pierreggt,pierreggt,https://github.com/pierreggt,78,78,288,288,210,210,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-61,mod,tod,Transit-Oriented Development[beta],hsullivan1201,hsullivan1201,https://github.com/hsullivan1201,76,76,2922,2922,2846,2846,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-62,map,amsterdam,Amsterdam,ryandicicco,ryandicicco,https://github.com/ryandicicco,74,74,2006,2006,1932,1932,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-63,mod,singaporean-trains,Singaporean Trains,YellowAquarium,YellowAquarium,https://github.com/YellowAquarium,74,74,138,138,64,64,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-64,mod,scrollable-dropdowns,Scrollable Dropdowns,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,72,72,2060,2060,1988,1988,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-65,map,nantes,Nantes,pierreggt,pierreggt,https://github.com/pierreggt,72,72,287,287,215,215,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-66,map,grand-geneve,Grand Genève,pierreggt,pierreggt,https://github.com/pierreggt,72,72,245,245,173,173,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-67,mod,anti-collision,Anti Collision,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,72,72,176,176,104,104,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-68,map,shanghai,Shanghai,Kronifer,Kronifer,https://github.com/Kronifer,69,69,1939,1939,1870,1870,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-69,mod,berlin-train-pack,Berlin Train Pack,nurisoleil,nurisoleil,https://github.com/nurisoleil,68,68,68,68,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-70,mod,german-regional-trains-and-ice,Regional & Long-Distance Trains Germany,nurisoleil,nurisoleil,https://github.com/nurisoleil,68,68,68,68,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-71,map,yukina-cz-praha,Praha,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,67,67,2845,2845,2778,2778,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-72,map,barcelona,Barcelona,Maximilian284,max02,https://github.com/Maximilian284,67,67,2125,2125,2058,2058,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-73,map,yukina-ua-kyiv,Київ / Kyiv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,67,67,1038,1038,971,971,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-74,map,seoul,Seoul,cromstar,cromstar,https://github.com/cromstar,67,67,673,673,606,606,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-75,map,greater-los-angeles,Greater Los Angeles,rslurry,slurry,https://github.com/rslurry,62,62,4017,4017,3955,3955,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-76,map,ciudad-de-mexico,Ciudad de México,rslurry,slurry,https://github.com/rslurry,61,61,2359,2359,2298,2298,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-77,map,istanbul,Istanbul,pierreggt,pierreggt,https://github.com/pierreggt,61,61,748,748,687,687,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-78,map,rhein-main-neckar,Frankfurt (Rhein-Main-Neckar),pierreggt,pierreggt,https://github.com/pierreggt,61,61,437,437,376,376,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-79,mod,noah-great-society,Great Society Metro Train,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,61,61,318,318,257,257,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-80,map,beijing,Beijing,Kronifer,Kronifer,https://github.com/Kronifer,60,60,1195,1195,1135,1135,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-81,map,vienna,Vienna,Rmerr1,Rmerr1,https://github.com/Rmerr1,60,60,800,800,740,740,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-82,map,madrid,Madrid,Maximilian284,max02,https://github.com/Maximilian284,59,59,1898,1898,1839,1839,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-83,map,yukina-hu-budapest,Budapest,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,59,59,457,457,398,398,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-84,map,baghdad,Baghdad,pierreggt,pierreggt,https://github.com/pierreggt,59,59,344,344,285,285,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-85,map,grand-tunis,Grand Tunis,m0etez,m0etez,https://github.com/m0etez,57,57,57,57,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-86,map,baltimore-dc-corridor,Baltimore-DC Corridor,rslurry,slurry,https://github.com/rslurry,56,56,1214,1214,1158,1158,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-87,map,pays-basque,Euskal Herria,pierreggt,pierreggt,https://github.com/pierreggt,56,56,133,133,77,77,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-88,mod,time-boost,Time Boost,patchbaywizard,patchbaywizard,https://github.com/patchbaywizard,55,55,422,422,367,367,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-89,map,reunion,La Réunion,pierreggt,pierreggt,https://github.com/pierreggt,55,55,136,136,81,81,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-90,map,guadeloupe,Guadeloupe,pierreggt,pierreggt,https://github.com/pierreggt,52,52,109,109,57,57,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-91,map,jelegend-tokyo,東京 (Tokyo),jelegend,jelegend,https://github.com/jelegend,51,51,3960,3960,3909,3909,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-92,map,martinique,Martinique,pierreggt,pierreggt,https://github.com/pierreggt,51,51,106,106,55,55,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-93,map,milan,Milan,Maximilian284,max02,https://github.com/Maximilian284,50,50,1264,1264,1214,1214,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-94,map,brest,Brest,pierreggt,pierreggt,https://github.com/pierreggt,50,50,99,99,49,49,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-95,map,ottawa,Ottawa,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,49,49,1050,1050,1001,1001,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-96,map,cancun-riviera-maya,Cancun / Riviera Maya,Meszier83,Meszier83,https://github.com/Meszier83,48,48,530,530,482,482,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-97,map,rome,Rome,Maximilian284,max02,https://github.com/Maximilian284,47,47,1312,1312,1265,1265,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-98,mod,stm-pack,STM Montréal Train Pack,Haeffound,Haeffound,https://github.com/Haeffound,47,47,86,86,39,39,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-99,map,oslo-no,Oslo,rslurry,slurry,https://github.com/rslurry,46,46,1046,1046,1000,1000,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-100,map,helsinki,Helsinki,rslurry,slurry,https://github.com/rslurry,45,45,1524,1524,1479,1479,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-101,map,mfn-madisonwi,Madison,crumpetime,muffintime,https://github.com/crumpetime,45,45,755,755,710,710,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-102,map,hamburg,Hamburg,pierreggt,pierreggt,https://github.com/pierreggt,45,45,410,410,365,365,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-103,map,caen,Caen,pierreggt,pierreggt,https://github.com/pierreggt,45,45,82,82,37,37,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-104,mod,train-anarchy,Train Anarchy,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,44,44,575,575,531,531,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-105,map,mumbai,Mumbai,ryandicicco,ryandicicco,https://github.com/ryandicicco,44,44,151,151,107,107,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-106,mod,satellite-overlay,Satellite Overlay,TransitCore,TransitCore,https://github.com/TransitCore,43,43,1082,1082,1039,1039,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-107,map,calgary,Calgary,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,43,43,932,932,889,889,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-108,map,calais-dunkerque,Calais - Dunkerque,pierreggt,pierreggt,https://github.com/pierreggt,43,43,87,87,44,44,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-109,map,guyane,Guyane,pierreggt,pierreggt,https://github.com/pierreggt,42,42,82,82,40,40,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-110,map,angers,Angers,pierreggt,pierreggt,https://github.com/pierreggt,41,41,83,83,42,42,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-111,mod,lrt-trains,LRT Trains,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,40,40,1299,1299,1259,1259,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-112,mod,dantrains-abridged,Dan Trains Abridged,DanielD1909,DanielD1909,https://github.com/DanielD1909,40,40,1045,1045,1005,1005,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-113,map,ruhrgebiet,Ruhrgebiet,pierreggt,pierreggt,https://github.com/pierreggt,40,40,314,314,274,274,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-114,mod,subwaybuilder-peak-utilization,Peak Utilization,HaguBian,HaguBian,https://github.com/HaguBian,40,40,155,155,115,115,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-115,map,rouen,Rouen,pierreggt,pierreggt,https://github.com/pierreggt,40,40,80,80,40,40,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-116,map,amiens,Amiens,pierreggt,pierreggt,https://github.com/pierreggt,40,40,79,79,39,39,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-117,map,guangzhou,Guangzhou,Kronifer,Kronifer,https://github.com/Kronifer,39,39,1454,1454,1415,1415,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-118,map,yukina-pl-krakow,Kraków,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,39,39,1216,1216,1177,1177,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-119,map,yukina-lv-riga,Rīga,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,39,39,1035,1035,996,996,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-120,map,metz-nancy,Metz - Nancy,pierreggt,pierreggt,https://github.com/pierreggt,39,39,89,89,50,50,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-121,map,orleans,Orléans,pierreggt,pierreggt,https://github.com/pierreggt,39,39,77,77,38,38,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-122,map,pau,Pau,pierreggt,pierreggt,https://github.com/pierreggt,39,39,75,75,36,36,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-123,map,besancon,Besançon,pierreggt,pierreggt,https://github.com/pierreggt,39,39,74,74,35,35,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-124,map,la-rochelle,La Rochelle,pierreggt,pierreggt,https://github.com/pierreggt,39,39,72,72,33,33,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-125,map,shenzhen,Shenzhen,Kronifer,Kronifer,https://github.com/Kronifer,38,38,1302,1302,1264,1264,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-126,map,edmonton,Edmonton,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,38,38,758,758,720,720,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-127,mod,larp-builder,Larp Builder - The Biblically Accurate North American Transit Experience,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,38,38,299,299,261,261,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-128,map,le-mans,Le Mans,pierreggt,pierreggt,https://github.com/pierreggt,38,38,74,74,36,36,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-129,map,tours,Tours,pierreggt,pierreggt,https://github.com/pierreggt,37,37,72,72,35,35,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-130,map,le-havre,Le Havre,pierreggt,pierreggt,https://github.com/pierreggt,37,37,71,71,34,34,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-131,map,bucharest-ilfov,București + Ilfov,naealexandru95-del,naealexandru95-del,https://github.com/naealexandru95-del,37,37,58,58,21,21,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-132,map,greater-chicagoland,Greater Chicagoland,NerdieSanders,NerdieSanders,https://github.com/NerdieSanders,36,36,1028,1028,992,992,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-133,map,chongqing,Chongqing,Kronifer,Kronifer,https://github.com/Kronifer,36,36,1013,1013,977,977,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-134,map,yukina-tokyo,東京 (Tōkyō),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,36,36,987,987,951,951,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-135,map,muenchen,München,pierreggt,pierreggt,https://github.com/pierreggt,36,36,401,401,365,365,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-136,map,dijon,Dijon,pierreggt,pierreggt,https://github.com/pierreggt,36,36,70,70,34,34,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-137,map,reims,Reims,pierreggt,pierreggt,https://github.com/pierreggt,36,36,68,68,32,32,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-138,map,limoges,Limoges,pierreggt,pierreggt,https://github.com/pierreggt,36,36,64,64,28,28,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-139,map,yukina-osaka,大阪 (Ōsaka),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,35,35,2941,2941,2906,2906,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-140,map,puerto-rico,Puerto Rico,rslurry,slurry,https://github.com/rslurry,35,35,883,883,848,848,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-141,mod,danield1909-realism-pathfinding,Pathfinding Realism Mod,DanielD1909,DanielD1909,https://github.com/DanielD1909,35,35,450,450,415,415,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-142,map,troyes,Troyes,pierreggt,pierreggt,https://github.com/pierreggt,35,35,62,62,27,27,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-143,map,yukina-keihanshin,京阪神 (Keihanshin),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,33,33,1252,1252,1219,1219,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-144,map,opo-pt-metropolitan,"Porto, Portugal",bquelhas,bquelhas,https://github.com/bquelhas,33,33,1002,1002,969,969,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-145,map,au-syd2,Sydney,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,33,33,594,594,561,561,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-146,map,spokane,Spokane,ryandicicco,ryandicicco,https://github.com/ryandicicco,33,33,321,321,288,288,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-147,mod,us-generic,US Generic Train Pack,Haeffound,Haeffound,https://github.com/Haeffound,33,33,33,33,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-148,mod,singapore-simplified-trains,Singapore Simplified Trains Pack,Zeepheru,Zeepheru,https://github.com/Zeepheru,32,32,93,93,61,61,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-149,map,tampa-bay,Tampa Bay,rslurry,slurry,https://github.com/rslurry,31,31,1138,1138,1107,1107,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-150,map,rotterdam-the-hague,Rotterdam-The Hague,ryandicicco,ryandicicco,https://github.com/ryandicicco,31,31,1001,1001,970,970,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-151,map,south-florida,South Florida,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,31,31,518,518,487,487,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-152,map,au-brisbane,Brisbane,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,31,31,444,444,413,413,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-153,map,yukina-kyoto,京都 (Kyōto),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,30,30,1742,1742,1712,1712,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-154,mod,resizable-ui,Resizable UI,Tesarzh,Tesarzh,https://github.com/Tesarzh,30,30,362,362,332,332,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-155,map,quebec-city,Quebec City,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,29,29,821,821,792,792,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-156,map,rhode-island,Rhode Island,rslurry,slurry,https://github.com/rslurry,29,29,576,576,547,547,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-157,map,bonn-koeln,Bonn-Köln,pierreggt,pierreggt,https://github.com/pierreggt,29,29,282,282,253,253,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-158,map,catt-gran-santiago,Gran Santiago,holapapie-png,holapapie-png,https://github.com/holapapie-png,29,29,222,222,193,193,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-159,map,winnipeg,Winnipeg,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,28,28,606,606,578,578,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-160,map,yukina-ua-kharkiv,Харків / Kharkiv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,28,28,378,378,350,350,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-161,map,yukina-pl-gdansk,Gdańsk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,27,27,985,985,958,958,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-162,map,yukina-cz-brno,Brno,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,27,27,790,790,763,763,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-163,map,yukina-tw-kaohsiung,高雄 (Kaohsiung),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,27,27,727,727,700,700,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-164,map,brussels,Brussels,lexenygma,lexenygma,https://github.com/lexenygma,27,27,252,252,225,225,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-165,mod,la-metro-trainpack,LA Metro Trainpack,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,27,27,169,169,142,142,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-166,map,yukina-okinawa,沖縄 (Okinawa),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,26,26,921,921,895,895,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-167,map,yukina-pl-katowice-gzm,Katowice - GZM,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,26,26,720,720,694,694,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-168,map,yukina-tw-taichung,臺中 (Taichung),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,26,26,715,715,689,689,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-169,map,yukina-lt-vilnius,Vilnius,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,26,26,575,575,549,549,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-170,map,mfn-hamptonroads,Norfolk,crumpetime,muffintime,https://github.com/crumpetime,26,26,388,388,362,362,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-171,map,au-adelaide,Adelaide,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,26,26,306,306,280,280,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-172,mod,unrusted-cities-pack,Unrusted: An Alternative Rust Belt,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,26,26,256,256,230,230,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-173,map,au-canberra,Canberra,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,26,26,245,245,219,219,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-174,map,alexandria,Alexandria,pierreggt,pierreggt,https://github.com/pierreggt,26,26,151,151,125,125,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-175,map,yukina-ee-tallinn,Tallinn,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,25,25,924,924,899,899,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-176,map,incheon-4,Incheon,budhakr,budhakr,https://github.com/budhakr,25,25,887,887,862,862,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-177,map,valencia,Valencia,Maximilian284,max02,https://github.com/Maximilian284,25,25,610,610,585,585,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-178,map,cape-town,Cape Town,worstboyinaustral1a,worstboyinaustral1a,https://github.com/worstboyinaustral1a,25,25,460,460,435,435,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-179,mod,demand-clusters,Demand Clusters,m4d5hr1mp,m4d5hr1mp,https://github.com/m4d5hr1mp,25,25,392,392,367,367,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-180,map,zurich,Zurich,Kronifer,Kronifer,https://github.com/Kronifer,24,24,2350,2350,2326,2326,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-181,map,busan-4,Busan,budhakr,budhakr,https://github.com/budhakr,24,24,1294,1294,1270,1270,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-182,map,tel-aviv,Tel Aviv,BarKuperman,BarKuperman,https://github.com/BarKuperman,23,23,869,869,846,846,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-183,map,yukina-pl-wroclaw,Wrocław,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,23,23,614,614,591,591,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-184,map,au-perth,Perth,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,23,23,331,331,308,308,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-185,map,yukina-sk-bratislava,Bratislava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,23,23,315,315,292,292,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-186,mod,penguin-approved-rolling-stock,Penguin-Approved Rolling Stock,prodigious-penguin,prodigious-penguin,https://github.com/prodigious-penguin,23,23,302,302,279,279,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-187,map,mississippi,Mississippi,JayToTheAy,JayToTheAy,https://github.com/JayToTheAy,23,23,246,246,223,223,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-188,map,stuttgart,Stuttgart,pierreggt,pierreggt,https://github.com/pierreggt,23,23,180,180,157,157,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-189,mod,phillytrains,PhillyTrains,trevorsscott,trevorsscott,https://github.com/trevorsscott,23,23,32,32,9,9,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-190,map,yukina-bydgoszcz-torun,Bydgoszcz - Toruń,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,22,22,410,410,388,388,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-191,map,delhi,Delhi,ryandicicco,ryandicicco,https://github.com/ryandicicco,22,22,247,247,225,225,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-192,map,merida,Mérida,Meszier83,Meszier83,https://github.com/Meszier83,22,22,65,65,43,43,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-193,map,yukina-northern-kyushu,福北 (Fukuoka & Kitakyūshū),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,762,762,741,741,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-194,map,yukina-ua-odesa,Одеса / Odesa,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,373,373,352,352,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-195,map,rio-metropolitan,Rio de Janeiro,JGuylherme,JGuylherme,https://github.com/JGuylherme,21,21,298,298,277,277,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-196,map,ankara,Ankara,pierreggt,pierreggt,https://github.com/pierreggt,21,21,212,212,191,191,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-197,map,dubai,Dubai,ryandicicco,ryandicicco,https://github.com/ryandicicco,20,20,672,672,652,652,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-198,map,yukina-ua-lviv,Львів / Lviv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,20,20,388,388,368,368,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-199,map,bordeaux-arcachon-libourne,Bordeaux,pierreggt,pierreggt,https://github.com/pierreggt,20,20,312,312,292,292,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-200,map,yukina-tw-southern-taiwan,南臺灣 (Southern Taiwan),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,20,20,228,228,208,208,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-201,map,yukina-fukuoka,福岡 (Fukuoka),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,19,19,1135,1135,1116,1116,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-202,map,orlando,Orlando,rslurry,slurry,https://github.com/rslurry,19,19,642,642,623,623,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-203,map,bilbao,Bilbao,Maximilian284,max02,https://github.com/Maximilian284,19,19,595,595,576,576,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-204,map,richmond,Richmond,rslurry,slurry,https://github.com/rslurry,19,19,352,352,333,333,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-205,map,yukina-ua-dnipro,Дніпро / Dnipro,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,19,19,313,313,294,294,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-206,map,tri-cities,Tri-Cities,ryandicicco,ryandicicco,https://github.com/ryandicicco,19,19,248,248,229,229,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-207,map,hannover-braunschweig,Hannover-Braunschweig,pierreggt,pierreggt,https://github.com/pierreggt,19,19,118,118,99,99,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-208,map,monterrey,Monterrey,rslurry,slurry,https://github.com/rslurry,18,18,889,889,871,871,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-209,mod,chinese-trains,Chinese Trains,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,18,18,583,583,565,565,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-210,map,naples,Naples,Maximilian284,max02,https://github.com/Maximilian284,18,18,539,539,521,521,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-211,map,tijuana-san-diego,Tijuana-San Diego,rslurry,slurry,https://github.com/rslurry,18,18,500,500,482,482,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-212,map,nz-auckland,Auckland,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,18,18,476,476,458,458,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-213,map,turin,Turin,Maximilian284,max02,https://github.com/Maximilian284,18,18,371,371,353,353,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-214,mod,unrusted-chicago,Unrusted: Chicago - A denser South and Westside Chicago,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,18,18,151,151,133,133,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-215,map,greater-kuala-lumpur,Greater Kuala Lumpur,nzh0172,naz,https://github.com/nzh0172,17,17,679,679,662,662,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-216,map,greatertwincities,Greater Twin Cities,DanielD1909,DanielD1909,https://github.com/DanielD1909,17,17,407,407,390,390,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-217,map,bergen-stavanger-no,Bergen-Stavanger,rslurry,slurry,https://github.com/rslurry,17,17,368,368,351,351,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-218,map,yukina-sapporo-chitose,札幌 (Sapporo),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,1195,1195,1179,1179,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-219,map,cairo,Cairo,ryandicicco,ryandicicco,https://github.com/ryandicicco,16,16,552,552,536,536,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-220,map,yukina-pl-poznan,Poznań,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,466,466,450,450,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-221,map,oklahoma-city,Oklahoma City,ryandicicco,ryandicicco,https://github.com/ryandicicco,16,16,411,411,395,395,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-222,map,yukina-tw-hsinchu,新竹 (Hsinchu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,355,355,339,339,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-223,map,memphis,Memphis,rslurry,slurry,https://github.com/rslurry,16,16,301,301,285,285,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-224,mod,madrid-transit-pack,Madrid Transit Pack,xoaninc,xoaninc,https://github.com/xoaninc,16,16,258,258,242,242,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-225,map,catt-chile-central,Chile Central,holapapie-png,holapapie-png,https://github.com/holapapie-png,16,16,166,166,150,150,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-226,map,abu-dhabi,Abu Dhabi,pierreggt,pierreggt,https://github.com/pierreggt,16,16,135,135,119,119,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-227,map,yukina-kobe-akashi,神戸・姫路 (Kōbe & Himeji),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,15,15,841,841,826,826,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-228,map,guadalajara,Guadalajara,rslurry,slurry,https://github.com/rslurry,15,15,791,791,776,776,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-229,map,yukina-tw-tainan,臺南 (Tainan),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,15,15,438,438,423,423,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-230,map,xiamen,Xiamen,Kronifer,Kronifer,https://github.com/Kronifer,15,15,135,135,120,120,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-231,map,yukina-nagoya,名古屋 (Nagoya),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,1178,1178,1164,1164,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-232,map,yukina-sendai,仙台 (Sendai),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,706,706,692,692,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-233,map,florence,Florence,Maximilian284,max02,https://github.com/Maximilian284,14,14,342,342,328,328,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-234,map,yukina-asahikawa,旭川 (Asahikawa),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,286,286,272,272,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-235,map,yukina-nakaumi,中海 (Nakaumi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,283,283,269,269,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-236,mod,anysave,AnySave,BarKuperman,BarKuperman,https://github.com/BarKuperman,14,14,174,174,160,160,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-237,map,tehran,Tehran,pierreggt,pierreggt,https://github.com/pierreggt,14,14,130,130,116,116,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-238,map,nuernberg,Nürnberg,pierreggt,pierreggt,https://github.com/pierreggt,14,14,103,103,89,89,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-239,map,yukina-hiroshima-kure,広島 (Hiroshima),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,13,13,927,927,914,914,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-240,mod,kr-ktp,Korean Transit Pack,budhakr,budhakr,https://github.com/budhakr,13,13,494,494,481,481,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-241,map,cdmx-core,CDMX Core,rslurry,slurry,https://github.com/rslurry,13,13,372,372,359,359,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-242,map,greater-portland,Greater Portland,rslurry,slurry,https://github.com/rslurry,13,13,331,331,318,318,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-243,map,rochester,Rochester,rslurry,slurry,https://github.com/rslurry,13,13,299,299,286,286,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-244,map,jeju-f,Jeju,budhakr,budhakr,https://github.com/budhakr,13,13,278,278,265,265,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-245,map,bologna,Bologna,Maximilian284,max02,https://github.com/Maximilian284,13,13,259,259,246,246,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-246,map,nice-cote-d-azur,Nice,pierreggt,pierreggt,https://github.com/pierreggt,13,13,259,259,246,246,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-247,map,yukina-ua-zaporizhzhia,Запоріжжя / Zaporizhzhia,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,13,13,203,203,190,190,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-248,map,yukina-tw-hualien-taitung,花蓮・臺東 (Hualien & Taitung),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,13,13,94,94,81,81,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-249,map,los-angeles-county,Los Angeles County,rslurry,slurry,https://github.com/rslurry,12,12,1478,1478,1466,1466,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-250,map,yukina-kitakyushu-shimonoseki,北九州・下関 (Kitakyūshū & Shimonoseki),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,12,12,544,544,532,532,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-251,map,yukina-pl-lodz,Łódź,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,12,12,487,487,475,475,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-252,mod,basedgoat-trains,BasedGoat Trains,arniber21,arniber21,https://github.com/arniber21,12,12,300,300,288,288,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-253,map,ulsan-4,Ulsan,budhakr,budhakr,https://github.com/budhakr,12,12,253,253,241,241,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-254,map,yukina-pl-bialystok,Białystok,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,12,12,238,238,226,226,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-255,map,yukina-niigata,新潟 (Niigata),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,481,481,470,470,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-256,map,yukina-nagasaki,長崎 (Nagasaki),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,443,443,432,432,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-257,map,yukina-shizuoka-hamamatsu,静岡・浜松 (Shizuoka/Hamamatsu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,376,376,365,365,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-258,map,jacksonville,Jacksonville,rslurry,slurry,https://github.com/rslurry,11,11,328,328,317,317,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-259,map,pianura-veneta,Pianura Veneta,Maximilian284,max02,https://github.com/Maximilian284,11,11,292,292,281,281,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-260,map,yukina-nakadoori,中通り (Nakadōri),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,280,280,269,269,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-261,map,sejong-4,Sejong,budhakr,budhakr,https://github.com/budhakr,11,11,261,261,250,250,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-262,map,damascus,Damascus,pierreggt,pierreggt,https://github.com/pierreggt,11,11,142,142,131,131,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-263,map,ile-de-france,Paris (IDF),JcPires,JcPires,https://github.com/JcPires,11,11,141,141,130,130,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-264,map,beirut,Beirut,pierreggt,pierreggt,https://github.com/pierreggt,11,11,118,118,107,107,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-265,map,dresden,Dresden,pierreggt,pierreggt,https://github.com/pierreggt,11,11,116,116,105,105,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-266,map,bremen,Bremen,pierreggt,pierreggt,https://github.com/pierreggt,11,11,115,115,104,104,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-267,map,yukina-akita,秋田 (Akita),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,114,114,103,103,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-268,map,doha,Doha,pierreggt,pierreggt,https://github.com/pierreggt,11,11,102,102,91,91,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-269,map,jeddah-mecca,Jeddah & Mecca,pierreggt,pierreggt,https://github.com/pierreggt,11,11,93,93,82,82,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-270,map,kolkata,Kolkata,ryandicicco,ryandicicco,https://github.com/ryandicicco,11,11,55,55,44,44,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-271,map,suwon,Suwon,budhakr,budhakr,https://github.com/budhakr,11,11,42,42,31,31,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-272,mod,rise-and-run,Rise & Run,YellowAquarium,YellowAquarium,https://github.com/YellowAquarium,11,11,11,11,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-273,mod,cinematic-camera,Cinematic Camera,TransitCore,TransitCore,https://github.com/TransitCore,10,10,662,662,652,652,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-274,map,yukina-pl-szczecin,Szczecin,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,329,329,319,319,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-275,map,yukina-tsugaru,津軽 (Tsugaru),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,300,300,290,290,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-276,map,yukina-okayama,岡山 (Okayama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,291,291,281,281,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-277,map,trondheim-no,Trondheim,rslurry,slurry,https://github.com/rslurry,10,10,237,237,227,227,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-278,map,alicante,Alicante,Maximilian284,max02,https://github.com/Maximilian284,10,10,134,134,124,124,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-279,map,daejeon-4,Daejeon,budhakr,budhakr,https://github.com/budhakr,10,10,131,131,121,121,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-280,map,yukina-utsunomiya,宇都宮 (Utsunomiya),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,109,109,99,99,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-281,mod,unrusted-detroit,Unrusted: Detroit - A Denser Detroit,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,10,10,98,98,88,88,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-282,map,riyadh,Riyadh,pierreggt,pierreggt,https://github.com/pierreggt,10,10,97,97,87,87,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-283,map,yukina-tw-yilan,宜蘭 (Yilan),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,84,84,74,74,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-284,map,augsburg,Augsburg,pierreggt,pierreggt,https://github.com/pierreggt,10,10,83,83,73,73,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-285,map,aleppo,Aleppo,pierreggt,pierreggt,https://github.com/pierreggt,10,10,62,62,52,52,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-286,map,yukina-hu-gyor,Győr,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,37,37,27,27,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-287,map,yukina-cz-ostrava,Ostrava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,440,440,431,431,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-288,map,san-antonio,San Antonio,rslurry,slurry,https://github.com/rslurry,9,9,372,372,363,363,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-289,map,yukina-cz-plzen,Plzeň,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,326,326,317,317,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-290,map,yukina-cz-olomouc,Olomouc,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,266,266,257,257,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-291,mod,pause-on-start,Pause On Start,rslurry,slurry,https://github.com/rslurry,9,9,249,249,240,240,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-292,map,garda-lake,Garda Lake,Maximilian284,max02,https://github.com/Maximilian284,9,9,220,220,211,211,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-293,map,palma-de-mallorca,Palma de Mallorca,Maximilian284,max02,https://github.com/Maximilian284,9,9,208,208,199,199,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-294,map,saltillo,Saltillo,rslurry,slurry,https://github.com/rslurry,9,9,202,202,193,193,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-295,map,yukina-morioka,盛岡 (Morioka),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,200,200,191,191,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-296,map,nz-christchurch,Christchurch,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,9,9,188,188,179,179,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-297,map,yukina-cz-karlovy-vary,Karlovy Vary,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,147,147,138,138,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-298,map,yukina-wakayama,和歌山 (Wakayama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,96,96,87,87,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-299,map,yukina-kofu,甲府 (Kōfu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,89,89,80,80,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-300,map,yukina-miyazaki,宮崎 (Miyazaki),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,89,89,80,80,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-301,map,kuwait-city,Kuwait City,pierreggt,pierreggt,https://github.com/pierreggt,9,9,68,68,59,59,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-302,map,yukina-hakodate,函館 (Hakodate),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,487,487,479,479,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-303,map,yukina-toyama,富山 (Toyama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,391,391,383,383,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-304,map,san-juan,San Juan,rslurry,slurry,https://github.com/rslurry,8,8,365,365,357,357,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-305,map,yukina-lt-kaunas,Kaunas,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,284,284,276,276,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-306,map,santa-barbara,Santa Barbara,rslurry,slurry,https://github.com/rslurry,8,8,282,282,274,274,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-307,map,greater-baltimore,Greater Baltimore,rslurry,slurry,https://github.com/rslurry,8,8,259,259,251,251,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-308,map,sofia-bulgaria,Sofia,giannons46,giannons46,https://github.com/giannons46,8,8,225,225,217,217,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-309,map,yukina-ua-kryvyi-rih,Кривий Ріг / Kryvyi Rih,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,206,206,198,198,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-310,map,palermo,Palermo,Maximilian284,max02,https://github.com/Maximilian284,8,8,203,203,195,195,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-311,map,sevilla,Sevilla,Maximilian284,max02,https://github.com/Maximilian284,8,8,196,196,188,188,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-312,map,yukina-pl-rzeszow,Rzeszów,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,187,187,179,179,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-313,map,daegu-4,Daegu,budhakr,budhakr,https://github.com/budhakr,8,8,177,177,169,169,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-314,map,yukina-ee-ida-viru,Ida-Viru,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,167,167,159,159,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-315,map,yukina-pl-czestochowa,Częstochowa,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,139,139,131,131,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-316,map,yukina-cz-zlin,Zlín,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,135,135,127,127,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-317,map,gwangju-4,Gwangju,budhakr,budhakr,https://github.com/budhakr,8,8,126,126,118,118,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-318,map,yukina-nagano,長野 (Nagano),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,107,107,99,99,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-319,map,springfield-il,"Springfield, IL",NerdieSanders,NerdieSanders,https://github.com/NerdieSanders,8,8,96,96,88,88,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-320,map,aachen,Aachen,pierreggt,pierreggt,https://github.com/pierreggt,8,8,90,90,82,82,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-321,map,yukina-ua-uzhhorod-mukachevo,Закарпаття / Transcarpathia,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,67,67,59,59,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-322,map,changwon,Changwon,budhakr,budhakr,https://github.com/budhakr,8,8,59,59,51,51,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-323,map,chennai,Chennai,ryandicicco,ryandicicco,https://github.com/ryandicicco,8,8,54,54,46,46,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-324,map,yukina-hu-debrecen-nyiregyhaza,Debrecen - Nyíregyháza,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,48,48,40,40,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-325,map,jeonju-metropolitan,Jeonju-Gunsan-Iksan,budhakr,budhakr,https://github.com/budhakr,8,8,41,41,33,33,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-326,map,yukina-matsuyama,松山 (Matsuyama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,398,398,391,391,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-327,map,yukina-kagoshima-kirishima,鹿児島 (Kagoshima),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,369,369,362,362,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-328,map,yukina-cz-ustecko-chomutov,Ústí nad Labem - Chomutov,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,299,299,292,292,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-329,map,yukina-tw-chiayi,嘉義 (Chiayi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,279,279,272,272,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-330,map,ciudad-juarez-el-paso,Ciudad Juárez-El Paso,rslurry,slurry,https://github.com/rslurry,7,7,278,278,271,271,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-331,map,yukina-takamatsu,高松 (Takamatsu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,278,278,271,271,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-332,map,yukina-pl-lublin,Lublin,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,269,269,262,262,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-333,map,yukina-kumamoto,熊本 (Kumamoto),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,256,256,249,249,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-334,mod,tathan-casino,TATHAN Casino,TathanDev,TathanDev,https://github.com/TathanDev,7,7,239,239,232,232,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-335,mod,copy-paste,Copy Paste,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,7,7,237,237,230,230,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-336,map,yukina-tottori,鳥取 (Tottori),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,202,202,195,195,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-337,map,yukina-cz-liberec-jablonec,Liberec - Jablonec nad Nisou,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,188,188,181,181,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-338,map,yukina-cz-ceske-budejovice,České Budějovice,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,187,187,180,180,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-339,mod,hide-and-seek,Hide+Seek: The Mod [beta],nzh0172,naz,https://github.com/nzh0172,7,7,186,186,179,179,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-340,map,knoxville,Knoxville,rslurry,slurry,https://github.com/rslurry,7,7,164,164,157,157,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-341,map,antalya,Antalya,pierreggt,pierreggt,https://github.com/pierreggt,7,7,131,131,124,124,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-342,map,yukina-fuji-numazu,富士・沼津 (Fuji & Numazu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,130,130,123,123,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-343,map,yukina-kanazawa,金沢 (Kanazawa),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,118,118,111,111,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-344,map,yukina-maebashi,前橋 (Maebashi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,109,109,102,102,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-345,map,yukina-oita,大分 (Ōita),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,91,91,84,84,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-346,map,yukina-mito-hitachi,水戸・日立 (Mito & Hitachi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,89,89,82,82,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-347,map,muscat,Muscat,pierreggt,pierreggt,https://github.com/pierreggt,7,7,69,69,62,62,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-348,map,yukina-ua-mykolaiv-kherson,Миколаїв - Херсон / Mykolaiv & Kherson,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,68,68,61,61,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-349,map,yukina-sk-banska-bystrica,Banská Bystrica,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,65,65,58,58,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-350,map,yukina-ua-chernivtsi,Чернівці / Chernivtsi,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,56,56,49,49,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-351,map,yukina-ua-ternopil,Тернопіль / Ternopil,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,56,56,49,49,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-352,map,yukina-sk-nitra,Nitra,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,54,54,47,47,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-353,map,erbil,Erbil,pierreggt,pierreggt,https://github.com/pierreggt,7,7,41,41,34,34,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-354,map,gyeongju-pohang,Gyeongju-Pohang,budhakr,budhakr,https://github.com/budhakr,7,7,38,38,31,31,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-355,map,cheongju,Cheongju,budhakr,budhakr,https://github.com/budhakr,7,7,36,36,29,29,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-356,map,yukina-yamagata,山形 (Yamagata),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,379,379,373,373,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-357,map,yukina-kochi,高知 (Kōchi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,367,367,361,361,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-358,map,tromso-no,Tromsø,rslurry,slurry,https://github.com/rslurry,6,6,287,287,281,281,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-359,map,yukina-cz-hradec-pardubice,Hradec Králové - Pardubice,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,260,260,254,254,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-360,map,yukina-ee-parnu,Pärnu,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,244,244,238,238,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-361,map,yukina-ee-tartu,Tartu,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,201,201,195,195,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-362,map,yukina-lv-daugavpils,Daugavpils,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,190,190,184,184,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-363,map,yukina-lt-klaipeda,Klaipėda,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,174,174,168,168,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-364,map,yukina-pl-olsztyn,Olsztyn,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,141,141,135,135,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-365,map,mexicali,Mexicali-Imperial Valley-Yuma,rslurry,slurry,https://github.com/rslurry,6,6,132,132,126,126,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-366,map,yukina-pl-opole,Opole,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,130,130,124,124,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-367,map,kiel,Kiel,pierreggt,pierreggt,https://github.com/pierreggt,6,6,90,90,84,84,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-368,map,yukina-tokushima,徳島 (Tokushima),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,90,90,84,84,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-369,map,yukina-yamaguchi,山口 (Yamaguchi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,90,90,84,84,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-370,map,yukina-hachinohe,八戸 (Hachinohe),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,89,89,83,83,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-371,map,yukina-fukuyama,福山 (Fukuyama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,88,88,82,82,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-372,map,yukina-matsumoto,松本 (Matsumoto),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,88,88,82,82,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-373,map,yukina-sk-kosice-presov,Košice - Prešov,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,76,76,70,70,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-374,map,erfurt,Erfurt,pierreggt,pierreggt,https://github.com/pierreggt,6,6,71,71,65,65,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-375,map,yukina-sk-zilina,Žilina,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,48,48,42,42,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-376,map,yukina-hu-szeged,Szeged,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,35,35,29,29,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-377,map,shiraz,Shiraz,pierreggt,pierreggt,https://github.com/pierreggt,6,6,34,34,28,28,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-378,map,yukina-hu-pecs,Pécs,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,24,24,18,18,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-379,map,puebla,Puebla,rslurry,slurry,https://github.com/rslurry,5,5,297,297,292,292,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-380,map,orange-county,Orange County,rslurry,slurry,https://github.com/rslurry,5,5,245,245,240,240,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-381,map,catania,Catania,Maximilian284,max02,https://github.com/Maximilian284,5,5,204,204,199,199,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-382,map,yukina-pl-kielce,Kielce,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,176,176,171,171,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-383,map,yukina-lv-liepaja,Liepāja,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,158,158,153,153,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-384,map,yukina-lt-panevezys,Panevėžys,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,133,133,128,128,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-385,map,yukina-lt-siauliai,Šiauliai,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,133,133,128,128,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-386,map,riviera-romagnola,Riviera Romagnola,Maximilian284,max02,https://github.com/Maximilian284,5,5,124,124,119,119,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-387,map,yukina-cz-jihlava,Jihlava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,122,122,117,117,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-388,map,yukina-fukui,福井 (Fukui),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,91,91,86,86,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-389,map,mfn-rsw,Fort Myers,crumpetime,muffintime,https://github.com/crumpetime,5,5,89,89,84,84,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-390,map,freiburg,Freiburg im Breisgau,pierreggt,pierreggt,https://github.com/pierreggt,5,5,73,73,68,68,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-391,map,yukina-ua-vinnytsia,Вінниця / Vinnytsia,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,61,61,56,56,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-392,map,yukina-ua-rivne-lutsk,Рівне - Луцьк / Rivne & Lutsk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,60,60,55,55,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-393,map,yukina-ua-chernihiv,Чернігів / Chernihiv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,58,58,53,53,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-394,map,mosul,Mosul,pierreggt,pierreggt,https://github.com/pierreggt,5,5,42,42,37,37,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-395,map,yukina-sk-trencin,Trenčín,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,42,42,37,37,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-396,map,mashhad,Mashhad,pierreggt,pierreggt,https://github.com/pierreggt,5,5,40,40,35,35,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-397,map,gangneung,Gangneung,budhakr,budhakr,https://github.com/budhakr,5,5,32,32,27,27,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-398,map,yukina-hu-miskolc,Miskolc,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,32,32,27,27,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-399,map,chuncheon,Chuncheon,budhakr,budhakr,https://github.com/budhakr,5,5,30,30,25,25,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-400,map,yukina-hu-kaposvar,Kaposvár,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,23,23,18,18,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-401,mod,conceptrains,Conceptrains - Vietnamese Metro,luu8358,luu8358,https://github.com/luu8358,5,5,10,10,5,5,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-402,map,mfn-eug,Willamette Valley,crumpetime,muffintime,https://github.com/crumpetime,5,5,5,5,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-403,map,pianura-emiliana,Pianura Emiliana,Maximilian284,max02,https://github.com/Maximilian284,4,4,135,135,131,131,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-404,map,yukina-pl-zielona-gora,Zielona Góra,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,131,131,127,127,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-405,map,yukina-pl-legnica,Legnica - LGOM,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,112,112,108,108,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-406,map,yukina-pl-plock-wloclawek,Płock - Włocławek,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,105,105,101,101,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-407,map,bielefeld,Bielefeld,pierreggt,pierreggt,https://github.com/pierreggt,4,4,74,74,70,70,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-408,map,luebeck,Lübeck,pierreggt,pierreggt,https://github.com/pierreggt,4,4,71,71,67,67,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-409,map,yukina-ua-khmelnytskyi,Хмельницький / Khmelnytskyi,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,58,58,54,54,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-410,map,magdeburg,Magdeburg,pierreggt,pierreggt,https://github.com/pierreggt,4,4,54,54,50,50,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-411,map,yukina-ua-cherkasy,Черкаси / Cherkasy,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,53,53,49,49,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-412,map,yukina-ua-kremenchuk,Кременчук / Kremenchuk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,52,52,48,48,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-413,map,yukina-ua-kropyvnytskyi,Кропивницький / Kropyvnytskyi,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,52,52,48,48,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-414,map,chemnitz,Chemnitz,pierreggt,pierreggt,https://github.com/pierreggt,4,4,51,51,47,47,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-415,map,yukina-ua-ivano-frankivsk,Івано-Франківськ / Ivano-Frankivsk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,49,49,45,45,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-416,map,yukina-sk-poprad-spisska-nova-ves,Poprad - Spišská Nová Ves,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,45,45,41,41,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-417,map,yukina-hu-bekescsaba,Békéscsaba,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,30,30,26,26,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-418,map,yukina-hu-veszprem-balaton,Veszprém - Balaton,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,28,28,24,24,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-419,map,bari,Bari,Maximilian284,max02,https://github.com/Maximilian284,3,3,211,211,208,208,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-420,map,yukina-pl-radom,Radom,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,128,128,125,125,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-421,map,yukina-pl-central-pomerania,Pomorze Środkowe,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,123,123,120,120,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-422,map,kristiansand-no,Kristiansand,rslurry,slurry,https://github.com/rslurry,3,3,111,111,108,108,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-423,map,yukina-ua-zhytomyr,Житомир / Zhytomyr,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,58,58,55,55,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-424,map,yukina-ua-sumy,Суми / Sumy,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,53,53,50,50,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-425,map,moenchengladbach,Mönchengladbach,pierreggt,pierreggt,https://github.com/pierreggt,3,3,49,49,46,46,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-426,map,yukina-ua-poltava,Полтава / Poltava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,49,49,46,46,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-427,map,yukina-hu-nyugat-dunantul,Nyugat-Dunántúl,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,27,27,24,24,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-428,map,yukina-hu-szekszard-baja,Szekszárd - Baja,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,20,20,17,17,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-429,mod,leovan-shanghai-operations,Shanghai Operations / 上海多制式运营,LeoVan1412,LeoVan1412,https://github.com/LeoVan1412,2,2,7,7,5,5,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-430,mod,advanced-analytics,Advanced Analytics,stefanorigano,Steno,https://github.com/stefanorigano,0,0,13939,13939,13939,13939,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-431,mod,danield1909-dantrains,"danTrains (v1.* ""Phoenix"")",DanielD1909,DanielD1909,https://github.com/DanielD1909,0,0,2300,2300,2300,2300,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-432,map,seoul-3,Seoul (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,1298,1298,1298,1298,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-433,mod,imb11-moveit,Move It!,IMB11,IMB11,https://github.com/IMB11,0,0,1231,1231,1231,1231,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-434,map,glasgow-edinburgh,Glasgow-Edinburgh,Kronifer,Kronifer,https://github.com/Kronifer,0,0,1037,1037,1037,1037,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-435,map,dublin,Dublin,Kronifer,Kronifer,https://github.com/Kronifer,0,0,608,608,608,608,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-436,map,warsaw-val,Warsaw,Valdotorium,Valdotorium,https://github.com/Valdotorium,0,0,524,524,524,524,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-437,map,busan-3,Busan (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,491,491,491,491,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-438,map,bangkok,Bangkok,nzh0172,naz,https://github.com/nzh0172,0,0,383,383,383,383,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-439,map,greater-newyork,Greater NYC,chasemanning040911-afk,lechicken,https://github.com/chasemanning040911-afk,0,0,380,380,380,380,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-440,map,lima,Lima,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,378,378,378,378,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-441,map,daytonatti,Daytonatti,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,355,355,355,355,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-442,map,bucharest-medium,Bucharest,metatablestudios,metatablestudios,https://github.com/metatablestudios,0,0,314,314,314,314,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-443,map,jerusalem,Jerusalem,BarKuperman,BarKuperman,https://github.com/BarKuperman,0,0,298,298,298,298,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-444,map,mfn-msy,New Orleans,crumpetime,muffintime,https://github.com/crumpetime,0,0,261,261,261,261,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-445,map,providence,Providence,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,239,239,239,239,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-446,map,incheon-3,Incheon (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,234,234,234,234,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-447,map,sacramento,Sacramento,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,234,234,234,234,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-448,map,anchorage-ak,Anchorage,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,229,229,229,229,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-449,map,albany,Albany,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,228,228,228,228,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-450,map,nashville,Nashville,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,225,225,225,225,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-451,map,trondheim-val,Trondheim,Valdotorium,Valdotorium,https://github.com/Valdotorium,0,0,210,210,210,210,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-452,map,daegu-3,Daegu (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,203,203,203,203,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-453,map,jeju-3,Jeju (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,194,194,194,194,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-454,map,connecticut-usa,Connecticut,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,191,191,191,191,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-455,map,buffalo-ny,Buffalo,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,187,187,187,187,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-456,map,colorado-ski-country,Colorado Ski Country,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,186,186,186,186,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-457,map,waterloo,Region of Waterloo,Kronifer,Kronifer,https://github.com/Kronifer,0,0,186,186,186,186,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-458,map,louisville,Louisville,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,181,181,181,181,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-459,map,pyongyang-nk,Pyongyang,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,158,158,158,158,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-460,map,willamette-valley,"Willamette Valley, OR",Phineapoo,Phineapoo,https://github.com/Phineapoo,0,0,157,157,157,157,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-461,map,mfn-northwestar,Northwest Arkansas,crumpetime,muffintime,https://github.com/crumpetime,0,0,156,156,156,156,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-462,map,charleston-sc,"Charleston, SC",PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,151,151,151,151,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-463,map,piedmont-triad,Piedmont Triad,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,149,149,149,149,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-464,map,sejong-3,Sejong (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,148,148,148,148,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-465,map,charleston-huntington-wv,Charleston-Huntington,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,143,143,143,143,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-466,map,mfn-rdu,Raleigh,crumpetime,muffintime,https://github.com/crumpetime,0,0,142,142,142,142,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-467,map,wilmington-nc,"Wilmington, NC",PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,135,135,135,135,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-468,map,pulau-pinang,Pulau Pinang,nzh0172,naz,https://github.com/nzh0172,0,0,117,117,117,117,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-469,map,dayton-oh,Dayton,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,116,116,116,116,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-470,map,montpellier-mediterranee,Montpellier,pierreggt,pierreggt,https://github.com/pierreggt,0,0,110,110,110,110,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-471,map,syracuse-ny,"Syracuse, NY",PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,104,104,104,104,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-472,map,toledo-oh,Toledo,bean1322,bean1322,https://github.com/bean1322,0,0,92,92,92,92,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-473,map,akron-oh,"Akron, OH",bean1322,bean1322,https://github.com/bean1322,0,0,91,91,91,91,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-474,map,daejeon-3,Daejeon (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,86,86,86,86,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-475,map,johor-bahru,Johor Bahru,nzh0172,naz,https://github.com/nzh0172,0,0,84,84,84,84,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-476,map,ulsan-3,Ulsan (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,83,83,83,83,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-477,map,cusco,Cusco,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,66,66,66,66,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-478,map,arequipa,Arequipa,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,64,64,64,64,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-479,map,gwangju-3,Gwangju (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,60,60,60,60,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-480,map,jeju-4,Jeju (40km×40km),budhakr,budhakr,https://github.com/budhakr,0,0,48,48,48,48,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-481,map,chiclayo,Chiclayo,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,46,46,46,46,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-482,map,piura,Piura,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,46,46,46,46,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-483,map,trujillo,Trujillo,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,46,46,46,46,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-484,map,chimbote,Chimbote,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,43,43,43,43,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-485,map,iquitos,Iquitos,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,43,43,43,43,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-486,map,huancayo-jauja,Huancayo/Jauja,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,41,41,41,41,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-487,mod,imb11-subwaycine,SubwayCine,IMB11,IMB11,https://github.com/IMB11,0,0,31,31,31,31,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-488,map,ipoh,Ipoh,nzh0172,naz,https://github.com/nzh0172,0,0,27,27,27,27,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-489,mod,prospector-ghebeek,Prospector,matematysek,matematysek,https://github.com/matematysek,0,0,23,23,23,23,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-490,map,ninicoo-bremen-stadt-lod2,Bremen Stadt – LoD2,ninicoooooo,ninicoooooo,https://github.com/ninicoooooo,0,0,0,0,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-491,mod,nyc-subway-divisions-mod,NYC Subway Train types pack,Username314159265358,Username314159265358,https://github.com/Username314159265358,0,0,0,0,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-492,mod,zz-deletion-fixture,Deletion Fixture,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,0,0,0,0,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
-493,mod,zz-deprecation-fixture,Deprecation Fixture,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,0,0,0,0,0,0,snapshot_2026_12_08.json,snapshot_2026_11_08.json
+1,mod,japanese-trains,Japanese Trains,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,992,992,3726,3726,2734,2734,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+2,mod,demand-developer,Demand Developer,Zaschrona,Zaschrona,https://github.com/Zaschrona,397,397,1291,1291,894,894,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+3,mod,auto-lines,Auto Lines,roquerodrigo,roquerodrigo,https://github.com/roquerodrigo,302,302,2157,2157,1855,1855,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+4,mod,map-markers,Map Markers,roquerodrigo,roquerodrigo,https://github.com/roquerodrigo,278,278,1805,1805,1527,1527,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+5,mod,neighborhood-station-names,Neighborhood Station Names,pendulating,pendulating,https://github.com/pendulating,256,256,3073,3073,2817,2817,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+6,map,genoa,Genoa,Maximilian284,max02,https://github.com/Maximilian284,253,253,1255,1255,1002,1002,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+7,map,seoul-4,Seoul,budhakr,budhakr,https://github.com/budhakr,245,245,4176,4176,3931,3931,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+8,mod,transit-overlay,Transit Overlay,BarKuperman,BarKuperman,https://github.com/BarKuperman,244,244,7027,7027,6783,6783,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+9,map,bangkok-area,Bangkok,guitarpawat,guitarpawat,https://github.com/guitarpawat,240,240,248,248,8,8,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+10,map,nz-wellington,Wellington,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,218,218,1106,1106,888,888,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+11,map,sydney,Sydney,WillBarouch,WillBarouch,https://github.com/WillBarouch,215,215,2008,2008,1793,1793,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+12,mod,distance-circles,Station Catchment Viewer,crumpetime,muffintime,https://github.com/crumpetime,187,187,9331,9331,9144,9144,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+13,mod,idfmpack,Paris IdFM Trains Pack,Haeffound,Haeffound,https://github.com/Haeffound,180,180,347,347,167,167,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+14,mod,induced-demand,Induced Demand,martig7,martig7,https://github.com/martig7,163,163,5108,5108,4945,4945,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+15,mod,improved-schematics,Improved Schematics,martig7,martig7,https://github.com/martig7,159,159,7224,7224,7065,7065,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+16,map,paris-ile-de-france,Paris - Ile de France,pierreggt,pierreggt,https://github.com/pierreggt,146,146,1897,1897,1751,1751,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+17,map,mfn-lasvegas,Las Vegas,crumpetime,muffintime,https://github.com/crumpetime,144,144,1039,1039,895,895,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+18,map,toronto,Toronto,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,112,112,3991,3991,3879,3879,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+19,mod,subwaybuilder-regions,Regions,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,109,109,6099,6099,5990,5990,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+20,map,singapore,Singapore,Zeepheru,Zeepheru,https://github.com/Zeepheru,109,109,225,225,116,116,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+21,mod,mtr-trains,Hong Kong MTR Trains,MaxCheng95,MaxCheng95,https://github.com/MaxCheng95,108,108,262,262,154,154,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+22,map,lyon,Lyon - Vallée du Rhône & Alpes,pierreggt,pierreggt,https://github.com/pierreggt,102,102,558,558,456,456,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+23,mod,track-anarchy,Track Anarchy,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,93,93,2389,2389,2296,2296,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+24,mod,station-dots,Station Dots,nzh0172,naz,https://github.com/nzh0172,92,92,3842,3842,3750,3750,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+25,map,montreal,Montreal,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,90,90,2820,2820,2730,2730,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+26,map,strasbourg,Strasbourg,pierreggt,pierreggt,https://github.com/pierreggt,90,90,420,420,330,330,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+27,map,marseille,Marseille - Provence,pierreggt,pierreggt,https://github.com/pierreggt,87,87,461,461,374,374,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+28,map,berlin-val,Berlin,Valdotorium,Valdotorium,https://github.com/Valdotorium,84,84,3032,3032,2948,2948,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+29,mod,orbital-surveyor,Orbital Surveyor,BarKuperman,BarKuperman,https://github.com/BarKuperman,82,82,2810,2810,2728,2728,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+30,mod,taiwan-trains,Taiwanese Metro and TR Pack,MaxCheng95,MaxCheng95,https://github.com/MaxCheng95,81,81,215,215,134,134,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+31,map,lille,Lille - Flandre & Hainaut,pierreggt,pierreggt,https://github.com/pierreggt,80,80,411,411,331,331,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+32,mod,valdotoriums-trains,Valdotoriums S-Bahn and Trams,Valdotorium,Valdotorium,https://github.com/Valdotorium,79,79,4462,4462,4383,4383,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+33,map,mfn-hong-kong,Hong Kong,crumpetime,muffintime,https://github.com/crumpetime,78,78,3517,3517,3439,3439,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+34,map,eurodistrict-bale,Eurodistrict of Basel,pierreggt,pierreggt,https://github.com/pierreggt,78,78,230,230,152,152,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+35,map,toulouse,Toulouse - Occitanie,pierreggt,pierreggt,https://github.com/pierreggt,77,77,365,365,288,288,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+36,mod,any-money,anyMoney,nzh0172,naz,https://github.com/nzh0172,75,75,2911,2911,2836,2836,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+37,map,arc-mediterraneen,L'Arc Méditerranéen,pierreggt,pierreggt,https://github.com/pierreggt,75,75,179,179,104,104,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+38,mod,german-regional-trains-and-ice,Regional & Long-Distance Trains Germany,nurisoleil,nurisoleil,https://github.com/nurisoleil,75,75,75,75,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+39,mod,berlin-train-pack,Berlin Train Pack,nurisoleil,nurisoleil,https://github.com/nurisoleil,74,74,74,74,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+40,mod,uk-generic-trains,UK Generic Trains Pack,Zeepheru,Zeepheru,https://github.com/Zeepheru,72,72,230,230,158,158,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+41,mod,noah-study-mod,Studies and Reviews,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,71,71,271,271,200,200,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+42,mod,intercity-hsr-trains,"Intercity, HSR & Express Metro Trains",danielloong714,danielloong714,https://github.com/danielloong714,69,69,879,879,810,810,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+43,map,grand-geneve,Grand Genève,pierreggt,pierreggt,https://github.com/pierreggt,69,69,252,252,183,183,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+44,mod,simple-trains,Simple Trains,Bobby-047,Bobby-047,https://github.com/Bobby-047,66,66,4181,4181,4115,4115,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+45,map,yukina-tw-taipei,臺北 (Taipei),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,66,66,2503,2503,2437,2437,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+46,map,corse,Corse,pierreggt,pierreggt,https://github.com/pierreggt,66,66,188,188,122,122,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+47,mod,network-status,Network Status,Valdotorium,Valdotorium,https://github.com/Valdotorium,64,64,3396,3396,3332,3332,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+48,map,moscow-and-oblast,Moscow,akospanov,akospanov,https://github.com/akospanov,64,64,636,636,572,572,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+49,mod,mode-manager,Mode Manager,Mpfk,Mpfk,https://github.com/Mpfk,63,63,2281,2281,2218,2218,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+50,map,yukina-pl-warszawa,Warszawa,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,63,63,2014,2014,1951,1951,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+51,mod,subway-builder-performance,Subway Builder Performance,rexmhall09,rexmhall09,https://github.com/rexmhall09,63,63,1732,1732,1669,1669,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+52,map,vancouver,Vancouver,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,62,62,2333,2333,2271,2271,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+53,map,amba,Buenos Aires,hernang87,hernang87,https://github.com/hernang87,62,62,814,814,752,752,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+54,mod,strict-snap,Strict Snap,YellowAquarium,YellowAquarium,https://github.com/YellowAquarium,62,62,101,101,39,39,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+55,mod,upzoned-transit,Upzoned Transit,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,61,61,988,988,927,927,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+56,map,nantes,Nantes,pierreggt,pierreggt,https://github.com/pierreggt,60,60,291,291,231,231,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+57,map,rennes,Rennes,pierreggt,pierreggt,https://github.com/pierreggt,59,59,292,292,233,233,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+58,mod,anti-collision,Anti Collision,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,59,59,184,184,125,125,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+59,map,amsterdam,Amsterdam,ryandicicco,ryandicicco,https://github.com/ryandicicco,58,58,2012,2012,1954,1954,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+60,mod,citymapper,Citymapper,Gio1112,giorgiodabest,https://giorgio.is-a.dev/,57,57,3110,3110,3053,3053,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+61,mod,missed-connections,Missed Connections,rslurry,slurry,https://github.com/rslurry,56,56,2282,2282,2226,2226,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+62,map,singapore-val,Singapore,Valdotorium,Valdotorium,https://github.com/Valdotorium,56,56,2174,2174,2118,2118,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+63,mod,singaporean-trains,Singaporean Trains,YellowAquarium,YellowAquarium,https://github.com/YellowAquarium,56,56,144,144,88,88,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+64,map,au-melbourne,Melbourne,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,55,55,822,822,767,767,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+65,mod,noah-great-society,Great Society Metro Train,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,55,55,320,320,265,265,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+66,map,lima-callao,Lima,drakersan1,drakersan1,https://github.com/drakersan1,54,54,140,140,86,86,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+67,map,yukina-cz-praha,Praha,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,51,51,2849,2849,2798,2798,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+68,map,seoul,Seoul,cromstar,cromstar,https://github.com/cromstar,51,51,678,678,627,627,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+69,mod,track-visualizer,track height visualizer,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,50,50,2959,2959,2909,2909,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+70,mod,tod,Transit-Oriented Development[beta],hsullivan1201,hsullivan1201,https://github.com/hsullivan1201,50,50,2924,2924,2874,2874,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+71,map,shanghai,Shanghai,Kronifer,Kronifer,https://github.com/Kronifer,50,50,1942,1942,1892,1892,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+72,map,pays-basque,Euskal Herria,pierreggt,pierreggt,https://github.com/pierreggt,50,50,137,137,87,87,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+73,map,yukina-hu-budapest,Budapest,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,48,48,459,459,411,411,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+74,map,reunion,La Réunion,pierreggt,pierreggt,https://github.com/pierreggt,47,47,140,140,93,93,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+75,mod,scrollable-dropdowns,Scrollable Dropdowns,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,45,45,2063,2063,2018,2018,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+76,map,rhein-main-neckar,Frankfurt (Rhein-Main-Neckar),pierreggt,pierreggt,https://github.com/pierreggt,45,45,441,441,396,396,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+77,map,brest,Brest,pierreggt,pierreggt,https://github.com/pierreggt,45,45,103,103,58,58,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+78,mod,game-speedup,Game SpeedUp,Valdotorium,Valdotorium,https://github.com/Valdotorium,44,44,3017,3017,2973,2973,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+79,map,guadeloupe,Guadeloupe,pierreggt,pierreggt,https://github.com/pierreggt,43,43,113,113,70,70,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+80,map,martinique,Martinique,pierreggt,pierreggt,https://github.com/pierreggt,43,43,110,110,67,67,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+81,map,grand-tunis,Grand Tunis,m0etez,m0etez,https://github.com/m0etez,43,43,58,58,15,15,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+82,map,madrid,Madrid,Maximilian284,max02,https://github.com/Maximilian284,42,42,1902,1902,1860,1860,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+83,map,beijing,Beijing,Kronifer,Kronifer,https://github.com/Kronifer,42,42,1198,1198,1156,1156,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+84,map,caen,Caen,pierreggt,pierreggt,https://github.com/pierreggt,42,42,87,87,45,45,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+85,map,yukina-ua-kyiv,Київ / Kyiv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,41,41,1040,1040,999,999,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+86,mod,us-generic,US Generic Train Pack,Haeffound,Haeffound,https://github.com/Haeffound,40,40,40,40,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+87,map,vienna,Vienna,Rmerr1,Rmerr1,https://github.com/Rmerr1,38,38,804,804,766,766,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+88,mod,time-boost,Time Boost,patchbaywizard,patchbaywizard,https://github.com/patchbaywizard,38,38,422,422,384,384,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+89,map,greater-los-angeles,Greater Los Angeles,rslurry,slurry,https://github.com/rslurry,37,37,4019,4019,3982,3982,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+90,map,barcelona,Barcelona,Maximilian284,max02,https://github.com/Maximilian284,37,37,2128,2128,2091,2091,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+91,map,baghdad,Baghdad,pierreggt,pierreggt,https://github.com/pierreggt,37,37,345,345,308,308,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+92,map,calais-dunkerque,Calais - Dunkerque,pierreggt,pierreggt,https://github.com/pierreggt,37,37,91,91,54,54,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+93,map,rouen,Rouen,pierreggt,pierreggt,https://github.com/pierreggt,37,37,84,84,47,47,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+94,map,orleans,Orléans,pierreggt,pierreggt,https://github.com/pierreggt,37,37,82,82,45,45,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+95,map,baltimore-dc-corridor,Baltimore-DC Corridor,rslurry,slurry,https://github.com/rslurry,36,36,1214,1214,1178,1178,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+96,map,angers,Angers,pierreggt,pierreggt,https://github.com/pierreggt,36,36,87,87,51,51,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+97,map,besancon,Besançon,pierreggt,pierreggt,https://github.com/pierreggt,36,36,78,78,42,42,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+98,map,hamburg,Hamburg,pierreggt,pierreggt,https://github.com/pierreggt,35,35,416,416,381,381,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+99,map,metz-nancy,Metz - Nancy,pierreggt,pierreggt,https://github.com/pierreggt,35,35,93,93,58,58,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+100,map,amiens,Amiens,pierreggt,pierreggt,https://github.com/pierreggt,35,35,83,83,48,48,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+101,map,le-mans,Le Mans,pierreggt,pierreggt,https://github.com/pierreggt,35,35,78,78,43,43,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+102,map,tours,Tours,pierreggt,pierreggt,https://github.com/pierreggt,35,35,77,77,42,42,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+103,mod,satellite-overlay,Satellite Overlay,TransitCore,TransitCore,https://github.com/TransitCore,34,34,1082,1082,1048,1048,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+104,map,ottawa,Ottawa,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,34,34,1050,1050,1016,1016,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+105,map,oslo-no,Oslo,rslurry,slurry,https://github.com/rslurry,34,34,1047,1047,1013,1013,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+106,map,guyane,Guyane,pierreggt,pierreggt,https://github.com/pierreggt,34,34,86,86,52,52,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+107,map,pau,Pau,pierreggt,pierreggt,https://github.com/pierreggt,34,34,79,79,45,45,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+108,map,la-rochelle,La Rochelle,pierreggt,pierreggt,https://github.com/pierreggt,34,34,76,76,42,42,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+109,map,le-havre,Le Havre,pierreggt,pierreggt,https://github.com/pierreggt,34,34,75,75,41,41,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+110,map,milan,Milan,Maximilian284,max02,https://github.com/Maximilian284,33,33,1266,1266,1233,1233,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+111,map,istanbul,Istanbul,pierreggt,pierreggt,https://github.com/pierreggt,33,33,750,750,717,717,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+112,map,dijon,Dijon,pierreggt,pierreggt,https://github.com/pierreggt,33,33,74,74,41,41,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+113,map,reims,Reims,pierreggt,pierreggt,https://github.com/pierreggt,33,33,72,72,39,39,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+114,map,limoges,Limoges,pierreggt,pierreggt,https://github.com/pierreggt,33,33,68,68,35,35,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+115,map,ciudad-de-mexico,Ciudad de México,rslurry,slurry,https://github.com/rslurry,32,32,2360,2360,2328,2328,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+116,map,jelegend-tokyo,東京 (Tokyo),jelegend,jelegend,https://github.com/jelegend,31,31,3960,3960,3929,3929,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+117,map,helsinki,Helsinki,rslurry,slurry,https://github.com/rslurry,31,31,1525,1525,1494,1494,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+118,mod,stm-pack,STM Montréal Train Pack,Haeffound,Haeffound,https://github.com/Haeffound,30,30,88,88,58,58,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+119,map,troyes,Troyes,pierreggt,pierreggt,https://github.com/pierreggt,30,30,66,66,36,36,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+120,mod,train-anarchy,Train Anarchy,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,29,29,576,576,547,547,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+121,map,spokane,Spokane,ryandicicco,ryandicicco,https://github.com/ryandicicco,29,29,321,321,292,292,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+122,map,ruhrgebiet,Ruhrgebiet,pierreggt,pierreggt,https://github.com/pierreggt,29,29,315,315,286,286,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+123,map,rome,Rome,Maximilian284,max02,https://github.com/Maximilian284,28,28,1315,1315,1287,1287,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+124,mod,lrt-trains,LRT Trains,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,28,28,1301,1301,1273,1273,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+125,map,yukina-lv-riga,Rīga,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,28,28,1038,1038,1010,1010,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+126,map,yukina-pl-krakow,Kraków,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,27,27,1217,1217,1190,1190,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+127,map,calgary,Calgary,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,27,27,932,932,905,905,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+128,map,guangzhou,Guangzhou,Kronifer,Kronifer,https://github.com/Kronifer,26,26,1454,1454,1428,1428,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+129,mod,dantrains-abridged,Dan Trains Abridged,DanielD1909,DanielD1909,https://github.com/DanielD1909,26,26,1045,1045,1019,1019,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+130,map,yukina-tokyo,東京 (Tōkyō),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,26,26,987,987,961,961,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+131,map,edmonton,Edmonton,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,26,26,760,760,734,734,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+132,map,muenchen,München,pierreggt,pierreggt,https://github.com/pierreggt,26,26,404,404,378,378,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+133,map,shenzhen,Shenzhen,Kronifer,Kronifer,https://github.com/Kronifer,25,25,1304,1304,1279,1279,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+134,map,mumbai,Mumbai,ryandicicco,ryandicicco,https://github.com/ryandicicco,25,25,151,151,126,126,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+135,map,greater-chicagoland,Greater Chicagoland,NerdieSanders,NerdieSanders,https://github.com/NerdieSanders,24,24,1028,1028,1004,1004,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+136,map,chongqing,Chongqing,Kronifer,Kronifer,https://github.com/Kronifer,24,24,1015,1015,991,991,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+137,map,rotterdam-the-hague,Rotterdam-The Hague,ryandicicco,ryandicicco,https://github.com/ryandicicco,23,23,1004,1004,981,981,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+138,map,brussels,Brussels,lexenygma,lexenygma,https://github.com/lexenygma,23,23,254,254,231,231,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+139,map,au-brisbane,Brisbane,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,22,22,446,446,424,424,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+140,map,bonn-koeln,Bonn-Köln,pierreggt,pierreggt,https://github.com/pierreggt,22,22,285,285,263,263,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+141,map,yukina-osaka,大阪 (Ōsaka),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,2941,2941,2920,2920,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+142,map,yukina-kyoto,京都 (Kyōto),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,1742,1742,1721,1721,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+143,map,yukina-pl-gdansk,Gdańsk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,988,988,967,967,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+144,map,yukina-pl-katowice-gzm,Katowice - GZM,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,722,722,701,701,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+145,map,yukina-lt-vilnius,Vilnius,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,21,21,577,577,556,556,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+146,map,south-florida,South Florida,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,21,21,518,518,497,497,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+147,mod,danield1909-realism-pathfinding,Pathfinding Realism Mod,DanielD1909,DanielD1909,https://github.com/DanielD1909,21,21,451,451,430,430,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+148,mod,larp-builder,Larp Builder - The Biblically Accurate North American Transit Experience,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,21,21,300,300,279,279,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+149,mod,unrusted-cities-pack,Unrusted: An Alternative Rust Belt,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,21,21,256,256,235,235,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+150,mod,singapore-simplified-trains,Singapore Simplified Trains Pack,Zeepheru,Zeepheru,https://github.com/Zeepheru,21,21,94,94,73,73,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+151,map,tampa-bay,Tampa Bay,rslurry,slurry,https://github.com/rslurry,20,20,1138,1138,1118,1118,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+152,map,quebec-city,Quebec City,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,20,20,822,822,802,802,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+153,map,valencia,Valencia,Maximilian284,max02,https://github.com/Maximilian284,20,20,610,610,590,590,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+154,map,winnipeg,Winnipeg,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,20,20,606,606,586,586,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+155,map,au-syd2,Sydney,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,20,20,594,594,574,574,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+156,map,cancun-riviera-maya,Cancun / Riviera Maya,Meszier83,Meszier83,https://github.com/Meszier83,20,20,531,531,511,511,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+157,mod,la-metro-trainpack,LA Metro Trainpack,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,20,20,170,170,150,150,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+158,map,puerto-rico,Puerto Rico,rslurry,slurry,https://github.com/rslurry,19,19,883,883,864,864,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+159,map,yukina-tw-southern-taiwan,南臺灣 (Southern Taiwan),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,19,19,230,230,211,211,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+160,map,alexandria,Alexandria,pierreggt,pierreggt,https://github.com/pierreggt,19,19,151,151,132,132,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+161,mod,phillytrains,PhillyTrains,trevorsscott,trevorsscott,https://github.com/trevorsscott,19,19,33,33,14,14,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+162,map,yukina-keihanshin,京阪神 (Keihanshin),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,18,18,1252,1252,1234,1234,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+163,map,yukina-okinawa,沖縄 (Okinawa),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,18,18,921,921,903,903,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+164,map,yukina-tw-kaohsiung,高雄 (Kaohsiung),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,18,18,728,728,710,710,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+165,map,yukina-tw-taichung,臺中 (Taichung),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,18,18,715,715,697,697,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+166,map,cape-town,Cape Town,worstboyinaustral1a,worstboyinaustral1a,https://github.com/worstboyinaustral1a,18,18,462,462,444,444,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+167,mod,resizable-ui,Resizable UI,Tesarzh,Tesarzh,https://github.com/Tesarzh,18,18,362,362,344,344,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+168,map,au-canberra,Canberra,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,18,18,247,247,229,229,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+169,map,yukina-bydgoszcz-torun,Bydgoszcz - Toruń,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,17,17,411,411,394,394,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+170,map,mfn-hamptonroads,Norfolk,crumpetime,muffintime,https://github.com/crumpetime,17,17,388,388,371,371,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+171,map,yukina-ee-tallinn,Tallinn,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,926,926,910,910,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+172,map,yukina-cz-brno,Brno,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,790,790,774,774,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+173,map,mfn-madisonwi,Madison,crumpetime,muffintime,https://github.com/crumpetime,16,16,755,755,739,739,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+174,map,yukina-pl-wroclaw,Wrocław,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,615,615,599,599,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+175,map,bilbao,Bilbao,Maximilian284,max02,https://github.com/Maximilian284,16,16,596,596,580,580,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+176,map,oklahoma-city,Oklahoma City,ryandicicco,ryandicicco,https://github.com/ryandicicco,16,16,414,414,398,398,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+177,map,yukina-ua-kharkiv,Харків / Kharkiv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,16,16,379,379,363,363,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+178,map,au-adelaide,Adelaide,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,16,16,307,307,291,291,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+179,map,stuttgart,Stuttgart,pierreggt,pierreggt,https://github.com/pierreggt,16,16,181,181,165,165,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+180,map,yukina-northern-kyushu,福北 (Fukuoka & Kitakyūshū),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,15,15,762,762,747,747,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+181,map,greatertwincities,Greater Twin Cities,DanielD1909,DanielD1909,https://github.com/DanielD1909,15,15,407,407,392,392,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+182,map,bergen-stavanger-no,Bergen-Stavanger,rslurry,slurry,https://github.com/rslurry,15,15,369,369,354,354,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+183,map,yukina-tw-hsinchu,新竹 (Hsinchu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,15,15,355,355,340,340,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+184,mod,penguin-approved-rolling-stock,Penguin-Approved Rolling Stock,prodigious-penguin,prodigious-penguin,https://github.com/prodigious-penguin,15,15,302,302,287,287,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+185,mod,unrusted-chicago,Unrusted: Chicago - A denser South and Westside Chicago,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,15,15,151,151,136,136,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+186,mod,rise-and-run,Rise & Run,YellowAquarium,YellowAquarium,https://github.com/YellowAquarium,15,15,15,15,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+187,map,zurich,Zurich,Kronifer,Kronifer,https://github.com/Kronifer,14,14,2350,2350,2336,2336,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+188,map,busan-4,Busan,budhakr,budhakr,https://github.com/budhakr,14,14,1296,1296,1282,1282,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+189,map,yukina-sapporo-chitose,札幌 (Sapporo),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,1195,1195,1181,1181,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+190,map,yukina-fukuoka,福岡 (Fukuoka),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,1135,1135,1121,1121,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+191,map,opo-pt-metropolitan,"Porto, Portugal",bquelhas,bquelhas,https://github.com/bquelhas,14,14,1004,1004,990,990,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+192,map,monterrey,Monterrey,rslurry,slurry,https://github.com/rslurry,14,14,889,889,875,875,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+193,map,tel-aviv,Tel Aviv,BarKuperman,BarKuperman,https://github.com/BarKuperman,14,14,869,869,855,855,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+194,map,dubai,Dubai,ryandicicco,ryandicicco,https://github.com/ryandicicco,14,14,672,672,658,658,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+195,map,tijuana-san-diego,Tijuana-San Diego,rslurry,slurry,https://github.com/rslurry,14,14,500,500,486,486,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+196,map,nz-auckland,Auckland,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,14,14,476,476,462,462,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+197,map,yukina-ua-odesa,Одеса / Odesa,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,374,374,360,360,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+198,map,yukina-sk-bratislava,Bratislava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,14,14,316,316,302,302,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+199,map,mississippi,Mississippi,JayToTheAy,JayToTheAy,https://github.com/JayToTheAy,14,14,246,246,232,232,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+200,map,catt-gran-santiago,Gran Santiago,holapapie-png,holapapie-png,https://github.com/holapapie-png,14,14,222,222,208,208,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+201,map,incheon-4,Incheon,budhakr,budhakr,https://github.com/budhakr,13,13,889,889,876,876,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+202,map,yukina-tw-tainan,臺南 (Tainan),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,13,13,438,438,425,425,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+203,map,yukina-ua-lviv,Львів / Lviv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,13,13,389,389,376,376,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+204,map,au-perth,Perth,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,13,13,332,332,319,319,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+205,map,jeju-f,Jeju,budhakr,budhakr,https://github.com/budhakr,13,13,280,280,267,267,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+206,map,tri-cities,Tri-Cities,ryandicicco,ryandicicco,https://github.com/ryandicicco,13,13,248,248,235,235,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+207,map,yukina-tw-hualien-taitung,花蓮・臺東 (Hualien & Taitung),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,13,13,94,94,81,81,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+208,map,guadalajara,Guadalajara,rslurry,slurry,https://github.com/rslurry,12,12,792,792,780,780,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+209,map,yukina-sendai,仙台 (Sendai),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,12,12,706,706,694,694,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+210,map,rhode-island,Rhode Island,rslurry,slurry,https://github.com/rslurry,12,12,577,577,565,565,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+211,map,cairo,Cairo,ryandicicco,ryandicicco,https://github.com/ryandicicco,12,12,553,553,541,541,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+212,map,yukina-pl-lodz,Łódź,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,12,12,489,489,477,477,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+213,map,yukina-pl-poznan,Poznań,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,12,12,467,467,455,455,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+214,map,bordeaux-arcachon-libourne,Bordeaux,pierreggt,pierreggt,https://github.com/pierreggt,12,12,313,313,301,301,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+215,map,trondheim-no,Trondheim,rslurry,slurry,https://github.com/rslurry,12,12,239,239,227,227,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+216,mod,subwaybuilder-peak-utilization,Peak Utilization,HaguBian,HaguBian,https://github.com/HaguBian,12,12,155,155,143,143,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+217,map,yukina-kobe-akashi,神戸・姫路 (Kōbe & Himeji),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,841,841,830,830,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+218,mod,kr-ktp,Korean Transit Pack,budhakr,budhakr,https://github.com/budhakr,11,11,495,495,484,484,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+219,mod,demand-clusters,Demand Clusters,m4d5hr1mp,m4d5hr1mp,https://github.com/m4d5hr1mp,11,11,392,392,381,381,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+220,map,turin,Turin,Maximilian284,max02,https://github.com/Maximilian284,11,11,372,372,361,361,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+221,map,yukina-asahikawa,旭川 (Asahikawa),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,11,11,286,286,275,275,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+222,mod,madrid-transit-pack,Madrid Transit Pack,xoaninc,xoaninc,https://github.com/xoaninc,11,11,258,258,247,247,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+223,map,delhi,Delhi,ryandicicco,ryandicicco,https://github.com/ryandicicco,11,11,247,247,236,236,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+224,map,abu-dhabi,Abu Dhabi,pierreggt,pierreggt,https://github.com/pierreggt,11,11,135,135,124,124,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+225,map,tehran,Tehran,pierreggt,pierreggt,https://github.com/pierreggt,11,11,130,130,119,119,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+226,map,bucharest-ilfov,București + Ilfov,naealexandru95-del,naealexandru95-del,https://github.com/naealexandru95-del,11,11,58,58,47,47,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+227,map,yukina-hiroshima-kure,広島 (Hiroshima),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,927,927,917,917,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+228,map,greater-kuala-lumpur,Greater Kuala Lumpur,nzh0172,naz,https://github.com/nzh0172,10,10,679,679,669,669,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+229,map,orlando,Orlando,rslurry,slurry,https://github.com/rslurry,10,10,642,642,632,632,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+230,map,yukina-kitakyushu-shimonoseki,北九州・下関 (Kitakyūshū & Shimonoseki),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,544,544,534,534,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+231,map,naples,Naples,Maximilian284,max02,https://github.com/Maximilian284,10,10,540,540,530,530,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+232,map,yukina-shizuoka-hamamatsu,静岡・浜松 (Shizuoka/Hamamatsu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,376,376,366,366,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+233,map,cdmx-core,CDMX Core,rslurry,slurry,https://github.com/rslurry,10,10,372,372,362,362,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+234,map,greater-portland,Greater Portland,rslurry,slurry,https://github.com/rslurry,10,10,332,332,322,322,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+235,map,yukina-nakadoori,中通り (Nakadōri),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,10,10,280,280,270,270,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+236,map,catt-chile-central,Chile Central,holapapie-png,holapapie-png,https://github.com/holapapie-png,10,10,166,166,156,156,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+237,map,xiamen,Xiamen,Kronifer,Kronifer,https://github.com/Kronifer,10,10,136,136,126,126,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+238,map,hannover-braunschweig,Hannover-Braunschweig,pierreggt,pierreggt,https://github.com/pierreggt,10,10,119,119,109,109,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+239,map,yukina-nagoya,名古屋 (Nagoya),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,1178,1178,1169,1169,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+240,mod,chinese-trains,Chinese Trains,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,9,9,583,583,574,574,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+241,map,yukina-niigata,新潟 (Niigata),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,481,481,472,472,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+242,map,rio-metropolitan,Rio de Janeiro,JGuylherme,JGuylherme,https://github.com/JGuylherme,9,9,298,298,289,289,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+243,map,yukina-nakaumi,中海 (Nakaumi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,283,283,274,274,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+244,map,yukina-ua-zaporizhzhia,Запоріжжя / Zaporizhzhia,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,204,204,195,195,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+245,mod,unrusted-detroit,Unrusted: Detroit - A Denser Detroit,NoahGarrf,NoahGarrf,https://github.com/NoahGarrf,9,9,99,99,90,90,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+246,map,yukina-tw-yilan,宜蘭 (Yilan),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,9,9,84,84,75,75,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+247,map,yukina-hakodate,函館 (Hakodate),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,487,487,479,479,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+248,map,san-juan,San Juan,rslurry,slurry,https://github.com/rslurry,8,8,366,366,358,358,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+249,map,jacksonville,Jacksonville,rslurry,slurry,https://github.com/rslurry,8,8,328,328,320,320,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+250,map,yukina-cz-plzen,Plzeň,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,327,327,319,319,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+251,mod,basedgoat-trains,BasedGoat Trains,arniber21,arniber21,https://github.com/arniber21,8,8,301,301,293,293,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+252,map,memphis,Memphis,rslurry,slurry,https://github.com/rslurry,8,8,301,301,293,293,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+253,map,yukina-tsugaru,津軽 (Tsugaru),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,300,300,292,292,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+254,map,yukina-okayama,岡山 (Okayama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,291,291,283,283,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+255,map,ankara,Ankara,pierreggt,pierreggt,https://github.com/pierreggt,8,8,213,213,205,205,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+256,map,yukina-morioka,盛岡 (Morioka),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,200,200,192,192,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+257,mod,anysave,AnySave,BarKuperman,BarKuperman,https://github.com/BarKuperman,8,8,174,174,166,166,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+258,map,yukina-utsunomiya,宇都宮 (Utsunomiya),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,109,109,101,101,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+259,map,riyadh,Riyadh,pierreggt,pierreggt,https://github.com/pierreggt,8,8,97,97,89,89,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+260,map,yukina-wakayama,和歌山 (Wakayama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,96,96,88,88,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+261,map,yukina-kofu,甲府 (Kōfu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,8,8,89,89,81,81,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+262,map,suwon,Suwon,budhakr,budhakr,https://github.com/budhakr,8,8,42,42,34,34,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+263,map,los-angeles-county,Los Angeles County,rslurry,slurry,https://github.com/rslurry,7,7,1478,1478,1471,1471,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+264,mod,cinematic-camera,Cinematic Camera,TransitCore,TransitCore,https://github.com/TransitCore,7,7,663,663,656,656,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+265,map,yukina-nagasaki,長崎 (Nagasaki),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,443,443,436,436,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+266,map,richmond,Richmond,rslurry,slurry,https://github.com/rslurry,7,7,352,352,345,345,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+267,map,yukina-ua-dnipro,Дніпро / Dnipro,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,313,313,306,306,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+268,map,rochester,Rochester,rslurry,slurry,https://github.com/rslurry,7,7,299,299,292,292,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+269,map,pianura-veneta,Pianura Veneta,Maximilian284,max02,https://github.com/Maximilian284,7,7,293,293,286,286,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+270,map,yukina-lt-kaunas,Kaunas,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,284,284,277,277,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+271,map,ulsan-4,Ulsan,budhakr,budhakr,https://github.com/budhakr,7,7,254,254,247,247,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+272,mod,pause-on-start,Pause On Start,rslurry,slurry,https://github.com/rslurry,7,7,249,249,242,242,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+273,map,yukina-pl-bialystok,Białystok,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,238,238,231,231,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+274,map,garda-lake,Garda Lake,Maximilian284,max02,https://github.com/Maximilian284,7,7,220,220,213,213,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+275,map,ile-de-france,Paris (IDF),JcPires,JcPires,https://github.com/JcPires,7,7,141,141,134,134,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+276,map,alicante,Alicante,Maximilian284,max02,https://github.com/Maximilian284,7,7,135,135,128,128,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+277,map,yukina-akita,秋田 (Akita),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,114,114,107,107,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+278,map,yukina-maebashi,前橋 (Maebashi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,109,109,102,102,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+279,map,nuernberg,Nürnberg,pierreggt,pierreggt,https://github.com/pierreggt,7,7,103,103,96,96,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+280,map,merida,Mérida,Meszier83,Meszier83,https://github.com/Meszier83,7,7,65,65,58,58,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+281,map,aleppo,Aleppo,pierreggt,pierreggt,https://github.com/pierreggt,7,7,62,62,55,55,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+282,map,yukina-ua-ternopil,Тернопіль / Ternopil,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,7,7,56,56,49,49,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+283,map,kolkata,Kolkata,ryandicicco,ryandicicco,https://github.com/ryandicicco,7,7,55,55,48,48,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+284,map,yukina-cz-ostrava,Ostrava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,441,441,435,435,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+285,map,yukina-toyama,富山 (Toyama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,391,391,385,385,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+286,map,florence,Florence,Maximilian284,max02,https://github.com/Maximilian284,6,6,343,343,337,337,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+287,map,yukina-pl-szczecin,Szczecin,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,330,330,324,324,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+288,map,santa-barbara,Santa Barbara,rslurry,slurry,https://github.com/rslurry,6,6,282,282,276,276,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+289,map,yukina-tw-chiayi,嘉義 (Chiayi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,279,279,273,273,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+290,map,yukina-cz-olomouc,Olomouc,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,266,266,260,260,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+291,map,sejong-4,Sejong,budhakr,budhakr,https://github.com/budhakr,6,6,261,261,255,255,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+292,map,yukina-kumamoto,熊本 (Kumamoto),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,256,256,250,250,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+293,mod,tathan-casino,TATHAN Casino,TathanDev,TathanDev,https://github.com/TathanDev,6,6,239,239,233,233,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+294,map,sofia-bulgaria,Sofia,giannons46,giannons46,https://github.com/giannons46,6,6,226,226,220,220,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+295,map,palma-de-mallorca,Palma de Mallorca,Maximilian284,max02,https://github.com/Maximilian284,6,6,209,209,203,203,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+296,map,saltillo,Saltillo,rslurry,slurry,https://github.com/rslurry,6,6,202,202,196,196,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+297,map,yukina-tottori,鳥取 (Tottori),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,202,202,196,196,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+298,map,sevilla,Sevilla,Maximilian284,max02,https://github.com/Maximilian284,6,6,196,196,190,190,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+299,map,yukina-pl-rzeszow,Rzeszów,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,187,187,181,181,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+300,map,yukina-pl-olsztyn,Olsztyn,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,142,142,136,136,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+301,map,yukina-pl-czestochowa,Częstochowa,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,140,140,134,134,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+302,map,yukina-fuji-numazu,富士・沼津 (Fuji & Numazu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,130,130,124,124,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+303,map,yukina-kanazawa,金沢 (Kanazawa),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,118,118,112,112,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+304,map,dresden,Dresden,pierreggt,pierreggt,https://github.com/pierreggt,6,6,117,117,111,111,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+305,map,bremen,Bremen,pierreggt,pierreggt,https://github.com/pierreggt,6,6,115,115,109,109,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+306,map,yukina-nagano,長野 (Nagano),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,107,107,101,101,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+307,map,doha,Doha,pierreggt,pierreggt,https://github.com/pierreggt,6,6,102,102,96,96,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+308,map,jeddah-mecca,Jeddah & Mecca,pierreggt,pierreggt,https://github.com/pierreggt,6,6,93,93,87,87,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+309,map,yukina-oita,大分 (Ōita),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,91,91,85,85,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+310,map,yukina-yamaguchi,山口 (Yamaguchi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,90,90,84,84,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+311,map,yukina-mito-hitachi,水戸・日立 (Mito & Hitachi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,89,89,83,83,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+312,map,augsburg,Augsburg,pierreggt,pierreggt,https://github.com/pierreggt,6,6,83,83,77,77,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+313,map,yukina-ua-mykolaiv-kherson,Миколаїв - Херсон / Mykolaiv & Kherson,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,68,68,62,62,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+314,map,yukina-ua-uzhhorod-mukachevo,Закарпаття / Transcarpathia,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,67,67,61,61,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+315,map,yukina-ua-chernivtsi,Чернівці / Chernivtsi,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,6,6,56,56,50,50,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+316,map,jeonju-metropolitan,Jeonju-Gunsan-Iksan,budhakr,budhakr,https://github.com/budhakr,6,6,41,41,35,35,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+317,map,yukina-matsuyama,松山 (Matsuyama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,398,398,393,393,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+318,map,yukina-kagoshima-kirishima,鹿児島 (Kagoshima),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,369,369,364,364,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+319,map,yukina-kochi,高知 (Kōchi),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,367,367,362,362,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+320,map,tromso-no,Tromsø,rslurry,slurry,https://github.com/rslurry,5,5,287,287,282,282,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+321,map,ciudad-juarez-el-paso,Ciudad Juárez-El Paso,rslurry,slurry,https://github.com/rslurry,5,5,278,278,273,273,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+322,map,yukina-takamatsu,高松 (Takamatsu),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,278,278,273,273,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+323,map,yukina-pl-lublin,Lublin,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,269,269,264,264,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+324,map,bologna,Bologna,Maximilian284,max02,https://github.com/Maximilian284,5,5,260,260,255,255,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+325,map,nice-cote-d-azur,Nice,pierreggt,pierreggt,https://github.com/pierreggt,5,5,259,259,254,254,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+326,map,yukina-ee-parnu,Pärnu,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,244,244,239,239,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+327,map,catania,Catania,Maximilian284,max02,https://github.com/Maximilian284,5,5,205,205,200,200,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+328,map,palermo,Palermo,Maximilian284,max02,https://github.com/Maximilian284,5,5,204,204,199,199,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+329,map,nz-christchurch,Christchurch,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,5,5,188,188,183,183,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+330,map,daegu-4,Daegu,budhakr,budhakr,https://github.com/budhakr,5,5,178,178,173,173,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+331,map,knoxville,Knoxville,rslurry,slurry,https://github.com/rslurry,5,5,164,164,159,159,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+332,map,yukina-cz-karlovy-vary,Karlovy Vary,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,147,147,142,142,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+333,map,damascus,Damascus,pierreggt,pierreggt,https://github.com/pierreggt,5,5,142,142,137,137,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+334,map,yukina-cz-zlin,Zlín,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,135,135,130,130,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+335,map,daejeon-4,Daejeon,budhakr,budhakr,https://github.com/budhakr,5,5,131,131,126,126,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+336,map,riviera-romagnola,Riviera Romagnola,Maximilian284,max02,https://github.com/Maximilian284,5,5,124,124,119,119,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+337,map,beirut,Beirut,pierreggt,pierreggt,https://github.com/pierreggt,5,5,118,118,113,113,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+338,map,kiel,Kiel,pierreggt,pierreggt,https://github.com/pierreggt,5,5,90,90,85,85,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+339,map,yukina-tokushima,徳島 (Tokushima),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,90,90,85,85,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+340,map,yukina-hachinohe,八戸 (Hachinohe),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,89,89,84,84,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+341,map,yukina-miyazaki,宮崎 (Miyazaki),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,89,89,84,84,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+342,map,yukina-matsumoto,松本 (Matsumoto),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,88,88,83,83,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+343,map,kuwait-city,Kuwait City,pierreggt,pierreggt,https://github.com/pierreggt,5,5,68,68,63,63,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+344,map,yukina-sk-banska-bystrica,Banská Bystrica,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,65,65,60,60,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+345,map,changwon,Changwon,budhakr,budhakr,https://github.com/budhakr,5,5,59,59,54,54,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+346,map,chennai,Chennai,ryandicicco,ryandicicco,https://github.com/ryandicicco,5,5,54,54,49,49,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+347,map,yukina-hu-debrecen-nyiregyhaza,Debrecen - Nyíregyháza,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,48,48,43,43,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+348,map,yukina-hu-szeged,Szeged,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,35,35,30,30,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+349,map,yukina-hu-pecs,Pécs,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,24,24,19,19,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+350,map,yukina-hu-kaposvar,Kaposvár,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,5,5,23,23,18,18,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+351,map,mfn-eug,Willamette Valley,crumpetime,muffintime,https://github.com/crumpetime,5,5,5,5,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+352,mod,spain-trains,Spain Trains,patrgl,patrgl,https://github.com/patrgl,5,5,5,5,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+353,map,yukina-yamagata,山形 (Yamagata),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,379,379,375,375,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+354,map,san-antonio,San Antonio,rslurry,slurry,https://github.com/rslurry,4,4,372,372,368,368,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+355,map,yukina-cz-ustecko-chomutov,Ústí nad Labem - Chomutov,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,299,299,295,295,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+356,map,puebla,Puebla,rslurry,slurry,https://github.com/rslurry,4,4,297,297,293,293,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+357,map,yukina-cz-hradec-pardubice,Hradec Králové - Pardubice,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,260,260,256,256,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+358,map,greater-baltimore,Greater Baltimore,rslurry,slurry,https://github.com/rslurry,4,4,259,259,255,255,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+359,map,orange-county,Orange County,rslurry,slurry,https://github.com/rslurry,4,4,245,245,241,241,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+360,mod,copy-paste,Copy Paste,seanyushoumori,seanyushoumori,https://github.com/seanyushoumori,4,4,237,237,233,233,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+361,map,yukina-ua-kryvyi-rih,Кривий Ріг / Kryvyi Rih,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,206,206,202,202,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+362,map,yukina-ee-tartu,Tartu,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,201,201,197,197,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+363,map,yukina-lv-daugavpils,Daugavpils,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,190,190,186,186,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+364,map,yukina-cz-liberec-jablonec,Liberec - Jablonec nad Nisou,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,188,188,184,184,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+365,map,yukina-cz-ceske-budejovice,České Budějovice,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,187,187,183,183,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+366,mod,hide-and-seek,Hide+Seek: The Mod [beta],nzh0172,naz,https://github.com/nzh0172,4,4,186,186,182,182,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+367,map,yukina-lt-klaipeda,Klaipėda,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,174,174,170,170,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+368,map,yukina-ee-ida-viru,Ida-Viru,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,167,167,163,163,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+369,map,yukina-lv-liepaja,Liepāja,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,158,158,154,154,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+370,map,pianura-emiliana,Pianura Emiliana,Maximilian284,max02,https://github.com/Maximilian284,4,4,135,135,131,131,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+371,map,yukina-lt-siauliai,Šiauliai,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,133,133,129,129,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+372,map,antalya,Antalya,pierreggt,pierreggt,https://github.com/pierreggt,4,4,132,132,128,128,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+373,map,mexicali,Mexicali-Imperial Valley-Yuma,rslurry,slurry,https://github.com/rslurry,4,4,132,132,128,128,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+374,map,yukina-pl-zielona-gora,Zielona Góra,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,131,131,127,127,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+375,map,yukina-pl-opole,Opole,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,130,130,126,126,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+376,map,springfield-il,"Springfield, IL",NerdieSanders,NerdieSanders,https://github.com/NerdieSanders,4,4,96,96,92,92,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+377,map,yukina-fukui,福井 (Fukui),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,91,91,87,87,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+378,map,aachen,Aachen,pierreggt,pierreggt,https://github.com/pierreggt,4,4,90,90,86,86,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+379,map,yukina-fukuyama,福山 (Fukuyama),ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,88,88,84,84,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+380,map,yukina-sk-kosice-presov,Košice - Prešov,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,76,76,72,72,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+381,map,yukina-ua-vinnytsia,Вінниця / Vinnytsia,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,61,61,57,57,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+382,map,yukina-ua-rivne-lutsk,Рівне - Луцьк / Rivne & Lutsk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,60,60,56,56,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+383,map,yukina-ua-chernihiv,Чернігів / Chernihiv,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,58,58,54,54,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+384,map,yukina-ua-khmelnytskyi,Хмельницький / Khmelnytskyi,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,58,58,54,54,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+385,map,yukina-sk-nitra,Nitra,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,54,54,50,50,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+386,map,yukina-ua-kropyvnytskyi,Кропивницький / Kropyvnytskyi,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,52,52,48,48,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+387,map,yukina-ua-ivano-frankivsk,Івано-Франківськ / Ivano-Frankivsk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,49,49,45,45,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+388,map,yukina-sk-zilina,Žilina,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,48,48,44,44,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+389,map,mosul,Mosul,pierreggt,pierreggt,https://github.com/pierreggt,4,4,42,42,38,38,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+390,map,yukina-sk-trencin,Trenčín,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,42,42,38,38,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+391,map,cheongju,Cheongju,budhakr,budhakr,https://github.com/budhakr,4,4,36,36,32,32,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+392,map,yukina-hu-miskolc,Miskolc,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,32,32,28,28,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+393,map,yukina-hu-veszprem-balaton,Veszprém - Balaton,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,4,4,28,28,24,24,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+394,map,yukina-pl-kielce,Kielce,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,176,176,173,173,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+395,map,yukina-lt-panevezys,Panevėžys,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,133,133,130,130,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+396,map,gwangju-4,Gwangju,budhakr,budhakr,https://github.com/budhakr,3,3,126,126,123,123,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+397,map,kristiansand-no,Kristiansand,rslurry,slurry,https://github.com/rslurry,3,3,111,111,108,108,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+398,map,yukina-pl-plock-wloclawek,Płock - Włocławek,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,105,105,102,102,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+399,map,mfn-rsw,Fort Myers,crumpetime,muffintime,https://github.com/crumpetime,3,3,89,89,86,86,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+400,map,bielefeld,Bielefeld,pierreggt,pierreggt,https://github.com/pierreggt,3,3,75,75,72,72,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+401,map,freiburg,Freiburg im Breisgau,pierreggt,pierreggt,https://github.com/pierreggt,3,3,73,73,70,70,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+402,map,erfurt,Erfurt,pierreggt,pierreggt,https://github.com/pierreggt,3,3,71,71,68,68,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+403,map,luebeck,Lübeck,pierreggt,pierreggt,https://github.com/pierreggt,3,3,71,71,68,68,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+404,map,muscat,Muscat,pierreggt,pierreggt,https://github.com/pierreggt,3,3,69,69,66,66,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+405,map,yukina-ua-zhytomyr,Житомир / Zhytomyr,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,58,58,55,55,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+406,map,yukina-ua-cherkasy,Черкаси / Cherkasy,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,53,53,50,50,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+407,map,yukina-ua-kremenchuk,Кременчук / Kremenchuk,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,52,52,49,49,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+408,map,yukina-ua-poltava,Полтава / Poltava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,49,49,46,46,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+409,map,erbil,Erbil,pierreggt,pierreggt,https://github.com/pierreggt,3,3,41,41,38,38,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+410,map,gyeongju-pohang,Gyeongju-Pohang,budhakr,budhakr,https://github.com/budhakr,3,3,38,38,35,35,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+411,map,shiraz,Shiraz,pierreggt,pierreggt,https://github.com/pierreggt,3,3,34,34,31,31,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+412,map,gangneung,Gangneung,budhakr,budhakr,https://github.com/budhakr,3,3,32,32,29,29,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+413,map,chuncheon,Chuncheon,budhakr,budhakr,https://github.com/budhakr,3,3,30,30,27,27,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+414,map,yukina-hu-bekescsaba,Békéscsaba,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,30,30,27,27,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+415,map,yukina-hu-szekszard-baja,Szekszárd - Baja,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,3,3,20,20,17,17,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+416,mod,conceptrains,Conceptrains - Vietnamese Metro,luu8358,luu8358,https://github.com/luu8358,3,3,10,10,7,7,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+417,map,bari,Bari,Maximilian284,max02,https://github.com/Maximilian284,2,2,211,211,209,209,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+418,map,yukina-pl-radom,Radom,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,128,128,126,126,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+419,map,yukina-pl-central-pomerania,Pomorze Środkowe,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,123,123,121,121,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+420,map,yukina-cz-jihlava,Jihlava,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,122,122,120,120,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+421,map,yukina-pl-legnica,Legnica - LGOM,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,112,112,110,110,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+422,map,magdeburg,Magdeburg,pierreggt,pierreggt,https://github.com/pierreggt,2,2,54,54,52,52,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+423,map,yukina-ua-sumy,Суми / Sumy,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,53,53,51,51,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+424,map,chemnitz,Chemnitz,pierreggt,pierreggt,https://github.com/pierreggt,2,2,51,51,49,49,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+425,map,moenchengladbach,Mönchengladbach,pierreggt,pierreggt,https://github.com/pierreggt,2,2,49,49,47,47,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+426,map,yukina-sk-poprad-spisska-nova-ves,Poprad - Spišská Nová Ves,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,45,45,43,43,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+427,map,mashhad,Mashhad,pierreggt,pierreggt,https://github.com/pierreggt,2,2,40,40,38,38,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+428,map,yukina-hu-gyor,Győr,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,37,37,35,35,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+429,map,yukina-hu-nyugat-dunantul,Nyugat-Dunántúl,ahkimn,Yukina-,https://subwaybuildermodded.com/credits,2,2,27,27,25,25,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+430,mod,leovan-shanghai-operations,Shanghai Operations / 上海多制式运营,LeoVan1412,LeoVan1412,https://github.com/LeoVan1412,1,1,7,7,6,6,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+431,mod,advanced-analytics,Advanced Analytics,stefanorigano,Steno,https://github.com/stefanorigano,0,0,13939,13939,13939,13939,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+432,mod,danield1909-dantrains,"danTrains (v1.* ""Phoenix"")",DanielD1909,DanielD1909,https://github.com/DanielD1909,0,0,2300,2300,2300,2300,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+433,map,seoul-3,Seoul (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,1298,1298,1298,1298,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+434,mod,imb11-moveit,Move It!,IMB11,IMB11,https://github.com/IMB11,0,0,1231,1231,1231,1231,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+435,map,glasgow-edinburgh,Glasgow-Edinburgh,Kronifer,Kronifer,https://github.com/Kronifer,0,0,1037,1037,1037,1037,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+436,map,dublin,Dublin,Kronifer,Kronifer,https://github.com/Kronifer,0,0,608,608,608,608,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+437,map,warsaw-val,Warsaw,Valdotorium,Valdotorium,https://github.com/Valdotorium,0,0,524,524,524,524,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+438,map,busan-3,Busan (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,491,491,491,491,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+439,map,bangkok,Bangkok,nzh0172,naz,https://github.com/nzh0172,0,0,383,383,383,383,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+440,map,greater-newyork,Greater NYC,chasemanning040911-afk,lechicken,https://github.com/chasemanning040911-afk,0,0,380,380,380,380,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+441,map,lima,Lima,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,378,378,378,378,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+442,map,daytonatti,Daytonatti,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,355,355,355,355,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+443,map,bucharest-medium,Bucharest,metatablestudios,metatablestudios,https://github.com/metatablestudios,0,0,314,314,314,314,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+444,map,jerusalem,Jerusalem,BarKuperman,BarKuperman,https://github.com/BarKuperman,0,0,298,298,298,298,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+445,map,mfn-msy,New Orleans,crumpetime,muffintime,https://github.com/crumpetime,0,0,261,261,261,261,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+446,map,providence,Providence,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,239,239,239,239,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+447,map,incheon-3,Incheon (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,234,234,234,234,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+448,map,sacramento,Sacramento,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,234,234,234,234,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+449,map,anchorage-ak,Anchorage,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,229,229,229,229,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+450,map,albany,Albany,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,228,228,228,228,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+451,map,nashville,Nashville,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,225,225,225,225,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+452,map,trondheim-val,Trondheim,Valdotorium,Valdotorium,https://github.com/Valdotorium,0,0,210,210,210,210,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+453,map,daegu-3,Daegu (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,203,203,203,203,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+454,map,jeju-3,Jeju (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,194,194,194,194,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+455,map,connecticut-usa,Connecticut,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,191,191,191,191,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+456,map,buffalo-ny,Buffalo,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,187,187,187,187,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+457,map,colorado-ski-country,Colorado Ski Country,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,186,186,186,186,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+458,map,waterloo,Region of Waterloo,Kronifer,Kronifer,https://github.com/Kronifer,0,0,186,186,186,186,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+459,map,louisville,Louisville,soccerjonj,soccerjonj,https://github.com/soccerjonj,0,0,181,181,181,181,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+460,map,pyongyang-nk,Pyongyang,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,158,158,158,158,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+461,map,willamette-valley,"Willamette Valley, OR",Phineapoo,Phineapoo,https://github.com/Phineapoo,0,0,157,157,157,157,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+462,map,mfn-northwestar,Northwest Arkansas,crumpetime,muffintime,https://github.com/crumpetime,0,0,156,156,156,156,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+463,map,charleston-sc,"Charleston, SC",PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,151,151,151,151,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+464,map,piedmont-triad,Piedmont Triad,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,149,149,149,149,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+465,map,sejong-3,Sejong (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,148,148,148,148,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+466,map,charleston-huntington-wv,Charleston-Huntington,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,143,143,143,143,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+467,map,mfn-rdu,Raleigh,crumpetime,muffintime,https://github.com/crumpetime,0,0,142,142,142,142,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+468,map,wilmington-nc,"Wilmington, NC",PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,135,135,135,135,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+469,map,pulau-pinang,Pulau Pinang,nzh0172,naz,https://github.com/nzh0172,0,0,117,117,117,117,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+470,map,dayton-oh,Dayton,PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,116,116,116,116,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+471,map,montpellier-mediterranee,Montpellier,pierreggt,pierreggt,https://github.com/pierreggt,0,0,110,110,110,110,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+472,map,syracuse-ny,"Syracuse, NY",PSWBSF,Potato Spaghetti Water Balloon Space Federation,https://youtu.be/dQw4w9WgXcQ?t=0,0,0,104,104,104,104,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+473,map,toledo-oh,Toledo,bean1322,bean1322,https://github.com/bean1322,0,0,92,92,92,92,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+474,map,akron-oh,"Akron, OH",bean1322,bean1322,https://github.com/bean1322,0,0,91,91,91,91,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+475,map,daejeon-3,Daejeon (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,86,86,86,86,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+476,map,johor-bahru,Johor Bahru,nzh0172,naz,https://github.com/nzh0172,0,0,84,84,84,84,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+477,map,ulsan-3,Ulsan (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,83,83,83,83,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+478,map,cusco,Cusco,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,66,66,66,66,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+479,map,arequipa,Arequipa,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,64,64,64,64,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+480,map,gwangju-3,Gwangju (30km×30km),budhakr,budhakr,https://github.com/budhakr,0,0,60,60,60,60,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+481,map,jeju-4,Jeju (40km×40km),budhakr,budhakr,https://github.com/budhakr,0,0,48,48,48,48,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+482,map,chiclayo,Chiclayo,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,46,46,46,46,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+483,map,piura,Piura,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,46,46,46,46,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+484,map,trujillo,Trujillo,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,46,46,46,46,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+485,map,chimbote,Chimbote,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,43,43,43,43,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+486,map,iquitos,Iquitos,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,43,43,43,43,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+487,map,huancayo-jauja,Huancayo/Jauja,kaicardenas0618,kaicardenas0618,https://github.com/kaicardenas0618,0,0,41,41,41,41,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+488,mod,imb11-subwaycine,SubwayCine,IMB11,IMB11,https://github.com/IMB11,0,0,31,31,31,31,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+489,map,ipoh,Ipoh,nzh0172,naz,https://github.com/nzh0172,0,0,27,27,27,27,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+490,mod,prospector-ghebeek,Prospector,matematysek,matematysek,https://github.com/matematysek,0,0,23,23,23,23,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+491,map,ninicoo-bremen-stadt-lod2,Bremen Stadt – LoD2,ninicoooooo,ninicoooooo,https://github.com/ninicoooooo,0,0,0,0,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+492,mod,nyc-subway-divisions-mod,NYC Subway Train types pack,Username314159265358,Username314159265358,https://github.com/Username314159265358,0,0,0,0,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+493,mod,zz-deletion-fixture,Deletion Fixture,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,0,0,0,0,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
+494,mod,zz-deprecation-fixture,Deprecation Fixture,subway-builder-modded-admin,Subway Builder Modded,https://subwaybuildermodded.com,0,0,0,0,0,0,snapshot_2026_12_19.json,snapshot_2026_11_19.json
